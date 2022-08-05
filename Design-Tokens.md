@@ -213,16 +213,15 @@ However, there is another way to set properties “globally”: `FluentTheme`.
 For example, let’s say an app wants to remove all corner radii from Fluent. They can do so by overriding all BorderRadius properties on `GlobalTokens` like so:
 
 ``` kotlin
-val aliasTokens = AliasTokens()
-aliasTokens.neutralBackgroundColor[AliasTokens.NeutralBackgroundColorTokens.Background1] = FluentColor(
-        light = Color.Red,
-        dark = Color.Magenta
-)
+val globalTokens = GlobalTokens()
+for(token in GlobalTokens.BorderRadiusTokens.values()) {
+    globalTokens.borderRadius[token] = 0.dp
+}
 ```
 
 Next, this custom instance of GlobalTokens can be used to initialize a FluentTheme:
 ``` kotlin
-FluentTheme(aliasTokens = AliasTokens()) {
+FluentTheme(globalTokens = globalTokens) {
     // Your code here
 }
 ```
