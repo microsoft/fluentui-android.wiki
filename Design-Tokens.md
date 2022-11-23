@@ -17,7 +17,7 @@ Let’s start with the basic definition of our global tokens. Below is a sample 
 
 ``` kotlin
 @Parcelize
-open class GlobalTokens : Parcelable {
+object class GlobalTokens : Parcelable {
 
     enum class NeutralColorTokens {
         Black,
@@ -138,7 +138,7 @@ open class AliasTokens {
         }
     }
 ```
-Reading and writing values works much the same way for Alias tokens as for Globals.
+Reading and writing values works for Alias tokens.
 
 
 ## Control Token
