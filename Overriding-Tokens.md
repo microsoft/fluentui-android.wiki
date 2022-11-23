@@ -2,7 +2,7 @@ This document explains how to override tokens from the Fluent Design System usin
 
 # Overriding Alias Tokens
 Alias tokens are stored on the FluentTheme object, so they can be overridden by passing an inherited class to alias Token in fluent Theme.
-Extend GlobalTokens class and update complete properties which is then passed to FluentTheme.
+Extend AliasTokens class and update complete properties which is then passed to FluentTheme.
 ``` kotlin
 //AliasTokens.kt
 @Parcelize
