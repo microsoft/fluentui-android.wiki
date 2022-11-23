@@ -3,7 +3,7 @@ This document covers the basics of our design token system and how it is impleme
 
 ## Tokens
 Design tokens come in three tiers.
-* Global tokens are effectively friendly names for constants. These have no semantic meaning on their own. 
+* Global tokens are effectively friendly names for constants. These have no semantic meaning on their own. They are not override-able.
     * Example: `grey 64 = #A3A3A3`, `medium icon size = 24 pt`
 * Alias tokens are imbued with semantic meaning. They should be derived from global tokens. Color-based alias tokens will have a number variants for different contexts (e.g. light mode, dark mode, high contrast, etc) and may vary from endpoint to endpoint.
     * Example: `neutral background 2 = gray 98 @ light, gray 36 @ dark`
@@ -19,45 +19,43 @@ Let’s start with the basic definition of our global tokens. Below is a sample 
 @Parcelize
 open class GlobalTokens : Parcelable {
 
-    enum class BrandColorTokens {
-        Color10,
-        Color20,
-        Color30,
-        Color40,
-        Color50,
-        Color60,
-        Color70,
-        Color80,
-        Color90,
-        Color100,
-        Color110,
-        Color120,
-        Color130,
-        Color140,
-        Color150,
-        Color160
+    enum class NeutralColorTokens {
+        Black,
+        Grey2,
+        Grey4,
+        Grey6,
+        Grey8,
+        Grey10,
+        Grey12,
+        Grey14,
+        Grey16,
+        Grey18,
+        Grey20,
+        Grey22,
+        Grey24,
+        Grey26,
+        Grey28,
+        Grey30
     }
 
-    open val brandColor: TokenSet<BrandColorTokens, Color> by lazy {
-        TokenSet { token ->
-            when (token) {
-                BrandColorTokens.Color10 -> Color(0xFF061724)
-                BrandColorTokens.Color20 -> Color(0xFF082338)
-                BrandColorTokens.Color30 -> Color(0xFF0A2E4A)
-                BrandColorTokens.Color40 -> Color(0xFF0C3B5E)
-                BrandColorTokens.Color50 -> Color(0xFF0E4775)
-                BrandColorTokens.Color60 -> Color(0xFF0F548C)
-                BrandColorTokens.Color70 -> Color(0xFF115EA3)
-                BrandColorTokens.Color80 -> Color(0xFF0F6CBD)
-                BrandColorTokens.Color90 -> Color(0xFF2886DE)
-                BrandColorTokens.Color100 -> Color(0xFF479EF5)
-                BrandColorTokens.Color110 -> Color(0xFF62ABF5)
-                BrandColorTokens.Color120 -> Color(0xFF77B7F7)
-                BrandColorTokens.Color130 -> Color(0xFF96C6FA)
-                BrandColorTokens.Color140 -> Color(0xFFB4D6FA)
-                BrandColorTokens.Color150 -> Color(0xFFCFE4FA)
-                BrandColorTokens.Color160 -> Color(0xFFEBF3FC)
-            }
+    fun neutralColor(token: NeutralColorTokens): Color {
+        return when (token) {
+            NeutralColorTokens.Black -> Color(0xFF000000)
+            NeutralColorTokens.Grey2 -> Color(0xFF050505)
+            NeutralColorTokens.Grey4 -> Color(0xFF0A0A0A)
+            NeutralColorTokens.Grey6 -> Color(0xFF0F0F0F)
+            NeutralColorTokens.Grey8 -> Color(0xFF141414)
+            NeutralColorTokens.Grey10 -> Color(0xFF1A1A1A)
+            NeutralColorTokens.Grey12 -> Color(0xFF1F1F1F)
+            NeutralColorTokens.Grey14 -> Color(0xFF242424)
+            NeutralColorTokens.Grey16 -> Color(0xFF292929)
+            NeutralColorTokens.Grey18 -> Color(0xFF2E2E2E)
+            NeutralColorTokens.Grey20 -> Color(0xFF333333)
+            NeutralColorTokens.Grey22 -> Color(0xFF383838)
+            NeutralColorTokens.Grey24 -> Color(0xFF3D3D3D)
+            NeutralColorTokens.Grey26 -> Color(0xFF424242)
+            NeutralColorTokens.Grey28 -> Color(0xFF474747)
+            NeutralColorTokens.Grey30 -> Color(0xFF4D4D4D)
         }
     }
 
@@ -70,22 +68,20 @@ open class GlobalTokens : Parcelable {
         Shadow64,
     }
 
-    open val elevation: TokenSet<ShadowTokens, Dp> by lazy {
-        TokenSet { token ->
-            when (token) {
-                ShadowTokens.Shadow02 -> 2.dp
-                ShadowTokens.Shadow04 -> 4.dp
-                ShadowTokens.Shadow08 -> 8.dp
-                ShadowTokens.Shadow16 -> 16.dp
-                ShadowTokens.Shadow28 -> 28.dp
-                ShadowTokens.Shadow64 -> 64.dp
-            }
+    fun elevation(token: ShadowTokens): Dp {
+        return when (token) {
+            ShadowTokens.Shadow02 -> 2.dp
+            ShadowTokens.Shadow04 -> 4.dp
+            ShadowTokens.Shadow08 -> 8.dp
+            ShadowTokens.Shadow16 -> 16.dp
+            ShadowTokens.Shadow28 -> 28.dp
+            ShadowTokens.Shadow64 -> 40.dp
         }
     }
 }
 ```
 
-These tokens can be read or modified by creating an instance of GlobalTokens and using publicly-accessible subscript notation for any given `TokenSet`.
+These tokens cannot be read or modified and are created by the fluent design team with careful consideration to be used as design standards.
 
 ## Alias Token
 
@@ -208,20 +204,11 @@ As an app, the first step towards providing a custom Fluent UI appearance for yo
 
 However, there is another way to set properties “globally”: `FluentTheme`.
 
-`FluentTheme` represent a way to group together a custom set of tokens—global, alias, and control—and apply them holistically to a specific view hierarchy, window, or even the entire app.
+`FluentTheme` represent a way to group together a custom set of tokens— alias and control—and apply them holistically to a specific view hierarchy, window, or even the entire app.
 
-For example, let’s say an app wants to remove all corner radii from Fluent. They can do so by overriding all BorderRadius properties on `GlobalTokens` like so:
-
+A custom instance of AliasTokens can be used to initialize a FluentTheme:
 ``` kotlin
-val globalTokens = GlobalTokens()
-for(token in GlobalTokens.BorderRadiusTokens.values()) {
-    globalTokens.borderRadius[token] = 0.dp
-}
-```
-
-Next, this custom instance of GlobalTokens can be used to initialize a FluentTheme:
-``` kotlin
-FluentTheme(globalTokens = globalTokens) {
+FluentTheme(aliasTokens = MyAliasTokens()) {
     // Your code here
 }
 ```
