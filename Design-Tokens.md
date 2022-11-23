@@ -109,36 +109,31 @@ open class AliasTokens {
             when (token) {
                 NeutralBackgroundColorTokens.Background1 ->
                     FluentColor(
-                            light = this.globalTokens.neutralColor[GlobalTokens.NeutralColorTokens.White],
-                            dark = this.globalTokens.neutralColor[GlobalTokens.NeutralColorTokens.Black],
-                            colorful = this.globalTokens.neutralColor[GlobalTokens.NeutralColorTokens.White]
+                        light = GlobalTokens.neutralColor(GlobalTokens.NeutralColorTokens.White),
+                        dark = GlobalTokens.neutralColor(GlobalTokens.NeutralColorTokens.Black)
                     )
 
                 NeutralBackgroundColorTokens.Background1Pressed ->
                     FluentColor(
-                            light = this.globalTokens.neutralColor[GlobalTokens.NeutralColorTokens.Grey88],
-                            dark = this.globalTokens.neutralColor[GlobalTokens.NeutralColorTokens.Grey18],
-                            colorful = this.globalTokens.neutralColor[GlobalTokens.NeutralColorTokens.Grey88]
+                        light = GlobalTokens.neutralColor(GlobalTokens.NeutralColorTokens.Grey88),
+                        dark = GlobalTokens.neutralColor(GlobalTokens.NeutralColorTokens.Grey18)
                     )
 
                 NeutralBackgroundColorTokens.Background1Selected ->
                     FluentColor(
-                            light = this.globalTokens.neutralColor[GlobalTokens.NeutralColorTokens.White],
-                            dark = this.globalTokens.neutralColor[GlobalTokens.NeutralColorTokens.Grey14],
-                            colorful = this.globalTokens.neutralColor[GlobalTokens.NeutralColorTokens.White]
+                        light = GlobalTokens.neutralColor(GlobalTokens.NeutralColorTokens.Grey92),
+                        dark = GlobalTokens.neutralColor(GlobalTokens.NeutralColorTokens.Grey14)
                     )
 
                 NeutralBackgroundColorTokens.Background2 ->
                     FluentColor(
-                            light = this.globalTokens.neutralColor[GlobalTokens.NeutralColorTokens.White],
-                            dark = this.globalTokens.neutralColor[GlobalTokens.NeutralColorTokens.Grey12],
-                            colorful = this.globalTokens.neutralColor[GlobalTokens.NeutralColorTokens.White]
+                        light = GlobalTokens.neutralColor(GlobalTokens.NeutralColorTokens.White),
+                        dark = GlobalTokens.neutralColor(GlobalTokens.NeutralColorTokens.Grey12)
                     )
             }
         }
     }
 ```
-Reading and writing values works for Alias tokens.
 
 
 ## Control Token
