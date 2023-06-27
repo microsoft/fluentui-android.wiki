@@ -1,3 +1,82 @@
+# AppBar
+**Package: com.microsoft.fluentui.tokenized**\
+\
+An app bar appears at the top of an app screen, below the status bar, and enables navigation through a series of hierarchical screens. When a new screen is displayed, a back button, often labeled with the title of the previous screen, appears on the left side of the bar. Sometimes, the right side of a navigation bar contains a control, like an Edit or a Done button, for managing the content within the active view. In a split view, a navigation bar may appear in a single pane of the split view. Navigation bars are translucent, may have a background tint, and can be configured to hide when the keyboard is onscreen, a gesture occurs, or a view resizes.
+### Params
+| Parameter | Type | Description | Is Parameter Mandatory | Default Value for Non-Mandatory Params |
+| --- | --- | --- | --- | --- |
+| title | String | Title Of the current page | Yes | N/A |
+| modifier | Modifier | Optional Modifier for updating appbar | No | Modifier |
+| appBarSize | AppBarSize | Enum to define App Bar Size | No | AppBarSize.Medium |
+| style | FluentStyle | Fluent Style of AppBar | No | FluentStyle.Neutral |
+| subTitle | String? | Subtitle to be displayed | No | null |
+| logo | @Composable (() -> Unit)? | Composable to be placed at left of Title | No | null |
+| searchMode | Boolean | Boolean to enable/disable searchMode | No | false |
+| navigationIcon | FluentIcon | Navigate Back Icon to be placed at extreme left | No | FluentIcon(SearchBarIcons.Arrowback, flipOnRtl = true) |
+| postTitleIcon | FluentIcon | Icon to be placed after title making the title clickable | No | FluentIcon() |
+| preSubtitleIcon | FluentIcon | Icon to be placed before subtitle | No | FluentIcon() |
+| postSubtitleIcon | FluentIcon | Icon to be placed after subtitle | No | FluentIcon(ListItemIcons.Chevron, contentDescription = LocalContext.current.resources.getString(R.string.fluentui_chevron)) |
+| rightAccessoryView | @Composable (RowScope.() -> Unit)? | Row Placeholder to be placed at right on AppTitle | No | null |
+| searchBar | @Composable (RowScope.() -> Unit)? | Composable to be placed as searchbar below appTitle | No | null |
+| bottomBar | @Composable (RowScope.() -> Unit)? | Composable to Be placed below appTitle | No | null |
+| appTitleDelta | Float | Ratio of opening of appTitle | No | 1.0F |
+| accessoryDelta | Float | Ratio of opening of accessory View | No | 1.0F |
+| appBarTokens | AppBarTokens? | Optional Tokens for App Bar to customize it | No | null |
+### Control Tokens
+# Avatar
+**Package: com.microsoft.fluentui.tokenized.persona**\
+\
+API to generate an avatar for a Person. Avatar behavior uses person image(if available), Initials generated from First and Last name of Person(if provided) or Anonymous Icons otherwise (as set in AvatarTokens).
+### Params
+| Parameter | Type | Description | Is Parameter Mandatory | Default Value for Non-Mandatory Parameters |
+|-----------|------|-------------|------------------------|-------------------------------------------|
+| person | Data Class | Data Class for the person whose Avatar is to be generated | Yes | N/A |
+| modifier | Modifier | Optional Modifier for avatar | No | Modifier |
+| size | AvatarSize | Set Size of Avatar | No | AvatarSize.Size32 |
+| enableActivityRings | Boolean | Enable/Disable Activity Rings on Avatar | No | false |
+| enablePresence | Boolean | Enable/Disable Presence Indicator on Avatar, if cutout is provided then presence indicator is not displayed | No | true |
+| cutoutIconDrawable | Int? | cutout drawable | No | null |
+| cutoutIconImageVector | ImageVector? | cutout image vector | No | null |
+| cutoutStyle | CutoutStyle | shape of the cutout | No | CutoutStyle.Circle |
+| cutoutContentDescription | String? | accessibility description for the cutout | No | null |
+| avatarToken | AvatarTokens? | Token to provide appearance values to Avatar | No | null |
+### Control Tokens
+# Avatar Carousel
+**Package: com.microsoft.fluentui.tokenized.persona**\
+\
+Generate an AvatarCarousel. This is a horizontally scrollable bar which is made up of AvatarCarouselItem. Avatar Carousel internally is a group of AvatarCarouselItem which can be used to create onClick based Avatar buttons.
+### Params
+| Parameter | Type | Description | Is Parameter Mandatory | Default Value for Non-Mandatory Parameters |
+|-----------|------|-------------|------------------------|-------------------------------------------|
+| avatarList | List<AvatarCarouselItem> | List of Avatars to be created in a carousel | Yes | N/A |
+| modifier | Modifier | Optional Modifier for Avatar carousel | No | Modifier |
+| size | AvatarCarouselSize | size of the carousel | No | AvatarCarouselSize.Small |
+| enablePresence | Boolean | enable/disable presence indicator on avatar | No | false |
+| avatarTokens | AvatarTokens? | Token to provide appearance values to Avatar | No | null |
+| avatarCarouselTokens | AvatarCarouselTokens? | Token to provide appearance values to Avatar Carousel | No | null |
+### Control Tokens
+# Avatar Group
+**Package: com.microsoft.fluentui.tokenized.persona**\
+\
+API to create a group of Avatar. This can be done in 2 formats, AvatarGroupStyle.Stack or AvatarGroupStyle.Pile. Stack has negative spacing between Avatars whereas Pile has positive. Activity Rings Can be enabled in both type of Groups, but presence indicator can be seen only in Pile
+### Params
+| Parameter | Type | Description | Is Parameter Mandatory | Default Value for Non-Mandatory Parameters |
+|-----------|------|-------------|------------------------|-------------------------------------------|
+| group | Group | [Group] of people whose Avatar has to be created | Yes | N/A |
+| modifier | Modifier | Optional modifier for AvatarGroup | No | Modifier |
+| size | AvatarSize | Set size of AvatarGroup | No | AvatarSize.Size32 |
+| style | AvatarGroupStyle | Set style of AvatarGroup | No | AvatarGroupStyle.Stack |
+| maxVisibleAvatar | Int | Maximum number of avatars to be displayed. If number is less than total Group size, Overflow Avatar is added | No | DEFAULT_MAX_AVATAR |
+| enablePresence | Boolean | Enable/Disable Presence Indicator in Avatars. Works only for [AvatarGroupStyle.Pile] | No | false |
+| avatarToken | AvatarTokens? | Token to provide appearance values to Avatar | No | null |
+| avatarGroupToken | AvatarGroupTokens? | Token to provide appearance values to AvatarGroup | No | null |
+### Control Tokens
+# Badge
+**Package: com.microsoft.fluentui.tokenized.notification**\
+\
+
+### Params
+### Control Tokens
 # Button
 **Package: com.microsoft.fluentui.tokenized.controls**\
 \
