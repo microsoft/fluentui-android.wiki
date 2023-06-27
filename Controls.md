@@ -1,5 +1,5 @@
 # Button
-Package: com.microsoft.fluentui.tokenized.controls
+**Package: com.microsoft.fluentui.tokenized.controls**\
 API to create a button, containing icon as well as text.
 ### Params
 | Parameter | Type | Description | Is Parameter Mandatory | Default Value for non-mandatory params |
