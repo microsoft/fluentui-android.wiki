@@ -276,3 +276,19 @@ Generate a Contextual Command Bar. This is a horizontally scrollable bar which i
 | contextualCommandBarTokens | ContextualCommandBarTokens? | Token to provide appearance values to Avatar. | No | null |
 
 ### Control Tokens
+**Package: com.microsoft.fluentui.tokenized.menu**\
+\
+Create a dialog with the given content. The dialog does not fill the screen and is normally used for modal events that require users to take an action before they can proceed.
+
+# Dialog
+
+### Params
+| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
+| --- | --- | --- | --- | --- |
+| onDismiss | () -> Unit | Execute any instruction when user tries to close the dialog. | Yes | N/A |
+| dialogProperties | DialogProperties | Optional modifier for dialog | No | DialogProperties(dismissOnBackPress = false, dismissOnClickOutside = false, securePolicy = SecureFlagPolicy.Inherit, usePlatformDefaultWidth = true) |
+| modifier | Modifier | Optional modifier for dialog | No | null |
+| dialogTokens | DialogTokens? | Optional tokens for customizing dialog's visual appearance | No | N/A |
+| content | @Composable () -> Unit | Content to be displayed inside the dialog | Yes | N/A |
+
+### Control Tokens
