@@ -244,3 +244,18 @@ A card nudge is a short message that helps people discover what they can do in a
 | cardNudgeTokens | CardNudgeTokens? | Optional Tokens for customizing CardNudge. | No | N/A |
 
 ### Control Tokens
+
+# Citation
+**Package: com.microsoft.fluentui.tokenized.notification**\
+\
+A citation is used to refer a certain text or a quotation from another source. It contains a single text value, usually a number.
+
+### Params
+| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
+| --- | --- | --- | --- | --- |
+| text | String | Text for the citation. Usually a number. | Yes | N/A |
+| onClick | (() -> Unit)? | onClick method for citation. Usually to provide the reference information. | No | null |
+| modifier | Modifier | Optional modifier for the citation. | No | Modifier |
+| citationTokens | CitationTokens? | Optional tokens to customize appearance. | No | null |
+
+### Control Tokens
