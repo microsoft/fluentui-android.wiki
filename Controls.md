@@ -670,7 +670,6 @@ A customized  list of personas. Can be a Single or multiline Persona.
 
 # Progress Indicator
 **Package: com.microsoft.fluentui.tokenized.progress**\
-\
 ## Linear Progress Indicator
 Create a Determinate Linear Progress Indicator
 ### Params
