@@ -418,32 +418,32 @@ Generate a Contextual Command Bar. This is a horizontally scrollable bar which i
 ### Control Tokens
 | Token | Description | Return Type |
 |-------|-------------|-------------|
-| `actionButtonBackgroundBrush(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns a brush for the background of the action button. | `Brush` |
-| `actionButtonIconColor(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the color of the icon on the action button. | `Color` |
-| `actionButtonIconPadding(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the padding values for the icon on the action button. | `PaddingValues` |
-| `actionButtonGradient(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns a list of colors for the gradient on the action button. | `List<Color>` |
-| `actionButtonGradientWidth(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the width of the gradient on the action button. | `Dp` |
-| `contextualCommandBarBackgroundBrush(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns a brush for the background of the contextual command bar. | `Brush` |
-| `itemBorderRadius(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the border radius for the items in the contextual command bar. | `Dp` |
-| `groupBorderRadius(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the border radius for the groups in the contextual command bar. | `Dp` |
-| `buttonSpacing(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the spacing between buttons in the contextual command bar. | `Dp` |
-| `buttonPadding(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the padding values for the buttons in the contextual command bar. | `Dp` |
-| `buttonMinWidth(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the minimum width of the buttons in the contextual command bar. | `Dp` |
-| `groupSpacing(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the spacing between groups in the contextual command bar. | `Dp` |
-| `iconSize(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the size of the icons in the contextual command bar. | `Dp` |
-| `iconVerticalPadding(contextualCommandBarInfo)` | Returns the vertical padding values for the icons in the contextual command bar. | `Dp` |
-| `typography(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the text style for the contextual command bar. | `TextStyle` |
-| `itemIconHorizontalPadding(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the horizontal padding values for the icons in the items of the contextual command bar. | `Dp` |
-| `groupIconHorizontalPadding(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the horizontal padding values for the icons in the groups of the contextual command bar. | `Dp` |
-| `buttonBackgroundBrush(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns a state brush for the background of the buttons in the contextual command bar. | `StateBrush` |
-| `iconColor(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns a state color for the icons in the contextual command bar. | `StateColor` |
-| `focusStroke(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns a list of border strokes for the focus state of the buttons in the contextual command bar. | `List<BorderStroke>` |
+| `actionButtonBackgroundBrush` | Returns a brush for the background of the action button. | `Brush` |
+| `actionButtonIconColor` | Returns the color of the icon on the action button. | `Color` |
+| `actionButtonIconPadding` | Returns the padding values for the icon on the action button. | `PaddingValues` |
+| `actionButtonGradient` | Returns a list of colors for the gradient on the action button. | `List<Color>` |
+| `actionButtonGradientWidth` | Returns the width of the gradient on the action button. | `Dp` |
+| `contextualCommandBarBackgroundBrush` | Returns a brush for the background of the contextual command bar. | `Brush` |
+| `itemBorderRadius` | Returns the border radius for the items in the contextual command bar. | `Dp` |
+| `groupBorderRadius` | Returns the border radius for the groups in the contextual command bar. | `Dp` |
+| `buttonSpacing` | Returns the spacing between buttons in the contextual command bar. | `Dp` |
+| `buttonPadding` | Returns the padding values for the buttons in the contextual command bar. | `Dp` |
+| `buttonMinWidth` | Returns the minimum width of the buttons in the contextual command bar. | `Dp` |
+| `groupSpacing` | Returns the spacing between groups in the contextual command bar. | `Dp` |
+| `iconSize
+` | Returns the size of the icons in the contextual command bar. | `Dp` |
+| `iconVerticalPadding` | Returns the vertical padding values for the icons in the contextual command bar. | `Dp` |
+| `typography` | Returns the text style for the contextual command bar. | `TextStyle` |
+| `itemIconHorizontalPadding` | Returns the horizontal padding values for the icons in the items of the contextual command bar. | `Dp` |
+| `groupIconHorizontalPadding` | Returns the horizontal padding values for the icons in the groups of the contextual command bar. | `Dp` |
+| `buttonBackgroundBrush` | Returns a state brush for the background of the buttons in the contextual command bar. | `StateBrush` |
+| `iconColor` | Returns a state color for the icons in the contextual command bar. | `StateColor` |
+| `focusStroke` | Returns a list of border strokes for the focus state of the buttons in the contextual command bar. | `List<BorderStroke>` |
 
+# Dialog
 **Package: com.microsoft.fluentui.tokenized.menu**\
 \
 Create a dialog with the given content. The dialog does not fill the screen and is normally used for modal events that require users to take an action before they can proceed.
-
-# Dialog
 
 ### Params
 | Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
@@ -455,6 +455,13 @@ Create a dialog with the given content. The dialog does not fill the screen and 
 | content | @Composable () -> Unit | Content to be displayed inside the dialog | Yes | N/A |
 
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| `backgroundBrush(dialogInfo: DialogInfo)` | Returns a brush for the background of the dialog. | `Brush` |
+| `cornerRadius(dialogInfo: DialogInfo)` | Returns the corner radius of the dialog. | `Dp` |
+| `elevation(dialogInfo: DialogInfo)` | Returns the elevation of the dialog. | `Dp` |
+| `borderBrush(dialogInfo: DialogInfo)` | Returns a brush for the border of the dialog. | `Brush` |
+| `borderStrokeWidth(dialogInfo: DialogInfo)` | Returns the stroke width of the border of the dialog. | `Dp` |
 
 # Drawer
 **Package: com.microsoft.fluentui.tokenized.drawer**\
@@ -472,6 +479,14 @@ Drawer block interaction with the rest of an app’s content with a scrim. They 
 | drawerContent | @Composable () -> Unit | Composable that represents content inside the drawer | Yes | N/A |
 
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| `backgroundBrush` | Returns a brush for the background of the drawer. | `Brush` |
+| `handleColor` | Returns the color of the handle for the drawer. | `Color` |
+| `elevation` | Returns the elevation of the drawer. | `Dp` |
+| `borderRadius` | Returns the border radius of the drawer. | `Dp` |
+| `scrimColor` | Returns the color of the scrim for the drawer. | `Color` |
+| `scrimOpacity` | Returns the opacity of the scrim for the drawer. | `Float` |
 
 # Label
 **Package: com.microsoft.fluentui.tokenized.controls**\
@@ -488,6 +503,10 @@ A standard UI label consisting of a simple text.
 | labelTokens | LabelTokens? | Option tokens for label styling | No | null |
 
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| `typography` | Returns the text style for the label. | `TextStyle` |
+| `textColor` | Returns the color of the text for the label. | `Color` |
 
 # Menu
 **Package: com.microsoft.fluentui.tokenized.menu**\
@@ -510,6 +529,13 @@ Menu changes its positioning depending on the available space, always trying to 
 | content | @Composable () -> Unit | Composable that represents content inside the Menu | Yes | @Composable () -> Unit |
 
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| `backgroundBrush` | Returns a brush for the background of the menu. | `Brush` |
+| `cornerRadius` | Returns the corner radius of the menu. | `Dp` |
+| `elevation` | Returns the elevation of the menu. | `Dp` |
+| `bottomMargin` | Returns the bottom margin of the menu. | `Dp` |
+| `sideMargin` | Returns the side margin of the menu. | `Dp` |
 
 # Persona
 **Package: com.microsoft.fluentui.tokenized.persona**\
@@ -533,6 +559,36 @@ A customized  list item. Can be a Single or multiline Avatar item. Size of the p
 | personaTokens | ListItemTokens? | tokens for the persona | No | null |
 
 ### Control token
+#### Avatar Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| `avatarStyle` | Returns style | `AvatarStyle` |
+| `fontTypography` | Returns typography | `TextStyle` |
+| `avatarSize` | Returns size | `Dp` |
+| `icon` | Returns icon | `ImageVector` |
+| `foregroundColor` | Returns foreground color | `Color` |
+| `backgroundBrush` | Returns background brush | `Brush` |
+| `presenceIcon` | Returns presence icon | `FluentIcon` |
+| `presenceOffset` | Returns presence offset | `DpOffset` |
+| `cornerRadius` | Returns corner radius | `Dp` |
+| `borderStroke` | Returns border stroke | `List<BorderStroke>` |
+| `cutoutCornerRadius` | Returns cutout corner radius | `Dp` |
+| `cutoutBackgroundColor` | Returns cutout background color | `Color` |
+| `cutoutBorderColor` | Returns cutout border color | `Color` |
+| `cutoutIconSize` | Returns cutout icon size | `Dp` |
+
+#### List Item Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| `backgroundBrush` | Returns a state brush for the background of the list item. | `StateBrush` |
+| `borderColor` | Returns a state color for the border of the list item. | `StateColor` |
+| `iconColor` | Returns a state color for the icon in the list item. | `StateColor` |
+| `cellHeight` | Returns the height of the list item. | `Dp` |
+| `unreadDotColor` | Returns the color of the unread dot in the list item. | `Color` |
+| `padding` | Returns the padding values for the list item. | `PaddingValues` |
+| `borderSize` | Returns the size of the border for the list item. | `Dp` |
+| `chevronTint` | Returns the tint color for the chevron in the list item. | `Color` |
+| `borderInset` | Returns the inset of the border for the list item. | `Dp` |
 
 # Persona Chip
 **Package: com.microsoft.fluentui.tokenized.persona**\
@@ -553,6 +609,16 @@ A customized  list item. Can be a Single or multiline Avatar item. Size of the p
 | personaChipTokens | PersonaChipTokens? | Optional tokens for persona chip | No | null |
 
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| `backgroundBrush` | Returns the brush used for the background of a PersonaChip control. | `StateBrush` |
+| `textColor` | Returns the color used for the text of a PersonaChip control. | `StateColor` |
+| `cornerRadius` | Returns the corner radius used for a PersonaChip control. | `Dp` |
+| `typography` | Returns the text style used for the text of a PersonaChip control. | `TextStyle` |
+| `verticalPadding` | Returns the vertical padding used for a PersonaChip control. | `Dp` |
+| `horizontalPadding` | Returns the horizontal padding used for a PersonaChip control. | `Dp` |
+| `avatarToTextSpacing` | Returns the spacing between the avatar and the text of a PersonaChip control. | `Dp` |
+| `avatarSize` | Returns the size of the avatar used in a PersonaChip control. | `AvatarSize` |
 
 # Persona List
 **Package: com.microsoft.fluentui.tokenized.persona**\
@@ -572,6 +638,36 @@ A customized  list of personas. Can be a Single or multiline Persona.
 | personaListTokens | ListItemTokens? | tokens for the persona list | No | null |
 
 ### Control Tokens
+#### Avatar Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| `avatarStyle` | Returns style | `AvatarStyle` |
+| `fontTypography` | Returns typography | `TextStyle` |
+| `avatarSize` | Returns size | `Dp` |
+| `icon` | Returns icon | `ImageVector` |
+| `foregroundColor` | Returns foreground color | `Color` |
+| `backgroundBrush` | Returns background brush | `Brush` |
+| `presenceIcon` | Returns presence icon | `FluentIcon` |
+| `presenceOffset` | Returns presence offset | `DpOffset` |
+| `cornerRadius` | Returns corner radius | `Dp` |
+| `borderStroke` | Returns border stroke | `List<BorderStroke>` |
+| `cutoutCornerRadius` | Returns cutout corner radius | `Dp` |
+| `cutoutBackgroundColor` | Returns cutout background color | `Color` |
+| `cutoutBorderColor` | Returns cutout border color | `Color` |
+| `cutoutIconSize` | Returns cutout icon size | `Dp` |
+
+#### List Item Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| `backgroundBrush` | Returns a state brush for the background of the list item. | `StateBrush` |
+| `borderColor` | Returns a state color for the border of the list item. | `StateColor` |
+| `iconColor` | Returns a state color for the icon in the list item. | `StateColor` |
+| `cellHeight` | Returns the height of the list item. | `Dp` |
+| `unreadDotColor` | Returns the color of the unread dot in the list item. | `Color` |
+| `padding` | Returns the padding values for the list item. | `PaddingValues` |
+| `borderSize` | Returns the size of the border for the list item. | `Dp` |
+| `chevronTint` | Returns the tint color for the chevron in the list item. | `Color` |
+| `borderInset` | Returns the inset of the border for the list item. | `Dp` |
 
 # Progress Indicator
 **Package: com.microsoft.fluentui.tokenized.progress**\
@@ -587,6 +683,11 @@ Create a Determinate Linear Progress Indicator
 | linearProgressIndicatorTokens | LinearProgressIndicatorTokens? | Token values for linear progress indicator | No | null |
 
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| `strokeWidth` | Returns the stroke width used for a LinearProgressIndicator control. | `Dp` |
+| `backgroundColor` | Returns the background color used for a LinearProgressIndicator control. | `Color` |
+| `color` | Returns the color used for the progress indicator of a LinearProgressIndicator control. | `Color` |
 
 ## Circular Progress Indicator
 Create a Determinate Circular Progress Indicator
@@ -600,6 +701,11 @@ Create a Determinate Circular Progress Indicator
 | circularProgressIndicatorTokens | CircularProgressIndicatorTokens? | Token values for circular progress indicator | No | null |
 
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| `size` | Returns the size used for a CircularProgressIndicator control. | `Dp` |
+| `strokeWidth` | Returns the stroke width used for a CircularProgressIndicator control. | `Dp` |
+| `brush` | Returns the brush used for the progress indicator of a CircularProgressIndicator control. | `Brush` |
 
 # Scaffold
 **Package: com.microsoft.fluentui.tokenized.compose**\
@@ -616,8 +722,6 @@ This component provides API to put together several compose components to constr
 | floatingActionButton | FabPosition | Main action button of the screen, typically a [FloatingActionButton] | No | FabPosition.End |
 | contentWindowInsets | WindowInsets | Window insets to be passed to [content] slot via [PaddingValues] params. Scaffold will take the insets into account from the top/bottom only if the [topBar]/[bottomBar] are not present, as the scaffold expect [topBar]/[bottomBar] to handle insets instead. | No | WindowInsets.systemBars |
 | content | @Composable (PaddingValues) -> Unit | The content of the scaffold | Yes | N/A |
-
-### Control Tokens
 
 # Search Bar
 **Package: com.microsoft.fluentui.tokenized.tokenized**\
@@ -644,6 +748,20 @@ API to create a searchbar. This control takes input from user's keyboard and run
 | searchBarTokens | SearchBarTokens? | Tokens which help in customizing appearance of search bar. | No | null |
 
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| `inputBackgroundBrush` | Returns the brush used for the background of the input field in a SearchBar control. | `Brush` |
+| `backgroundBrush` | Returns the brush used for the background of a SearchBar control. | `Brush` |
+| `textColor` | Returns the color used for the text in a SearchBar control. | `Color` |
+| `leftIconColor` | Returns the color used for the left icon in a SearchBar control. | `Color` |
+| `cursorColor` | Returns the brush used for the cursor in a SearchBar control. | `Brush` |
+| `rightIconColor` | Returns the color used for the right icon in a SearchBar control. | `Color` |
+| `typography` | Returns the text style used for the text in a SearchBar control. | `TextStyle` |
+| `leftIconSize` | Returns the size used for the left icon in a SearchBar control. | `Dp` |
+| `rightIconSize` | Returns the size used for the right icon in a SearchBar control. | `Dp` |
+| `circularProgressIndicatorSize` | Returns the size used for the progress indicator in a SearchBar control. | `CircularProgressIndicatorSize` |
+| `searchBarPadding` | Returns the padding used for a SearchBar control. | `PaddingValues` |
+| `height` | Returns the height used for a SearchBar control. | `Dp` |
 
 # Segmented Control
 **Package: com.microsoft.fluentui.tokenized.demos**\
@@ -660,6 +778,17 @@ API to create Pill shaped Button which will further be used in tabs and bars.
 | pillButtonTokens | PillButtonTokens? | Tokens to customize the design of pill button. | No | null |
 
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| `minHeight` | Returns the minimum height used for a PillButton control. | `Dp` |
+| `verticalPadding` | Returns the vertical padding used for a PillButton control. | `Dp` |
+| `iconSize` | Returns the size used for the icon in a PillButton control. | `Dp` |
+| `backgroundBrush` | Returns the brush used for the background of a PillButton control. | `StateBrush` |
+| `iconColor` | Returns the color used for the icon in a PillButton control. | `StateColor` |
+| `textColor` | Returns the color used for the text in a PillButton control. | `StateColor` |
+| `typography` | Returns the text style used for the text in a PillButton control. | `TextStyle` |
+| `focusStroke` | Returns the border stroke used for the focus state of a PillButton control. | `List<BorderStroke>` |
+| `notificationDotColor` | Returns the color used for the notification dot in a PillButton control. | `StateColor` |
 
 ## Pill Bar
 PI to create Bar of Pill button. The PillBar control is a linear set of two or more PillButton, each of which functions as a mutually exclusive button. PillBar are commonly used as filter for search results.
@@ -674,6 +803,9 @@ PI to create Bar of Pill button. The PillBar control is a linear set of two or m
 | pillBarTokens | PillBarTokens? | - | No | null |
 
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| `backgroundBrush` | Returns the brush used for the background of a PillBar control. | `Brush` |
 
 ## Pill tabs
 API to create PillTabs. The PillTabs control is a linear set of two or more PillButton, each of which functions as a mutually exclusive button. Within the control, all PillButton are equal in width. PillTabs are often used to display different views.
@@ -691,6 +823,10 @@ API to create PillTabs. The PillTabs control is a linear set of two or more Pill
 
 
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| `backgroundBrush` | Returns the brush used for the background of a PillTabs control. | `Brush` |
+| `trackBackgroundBrush` | Returns the brush used for the background of the track in a PillTabs control. | `Brush` |
 
 ## Pill Switch
 API to create PillSwitches. The PillSwitch control is a linear set of two or more PillButton, each of which functions as a mutually exclusive button. PillSwitches are used to toggling between two views.
@@ -706,6 +842,9 @@ API to create PillSwitches. The PillSwitch control is a linear set of two or mor
 | pillSwitchTokens | PillSwitchTokens? | Tokens to provide appearance value to PillSwitch. | No | null |
 
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| `backgroundBrush` | Returns the brush used for the background of a PillSwitch control. | `Brush` |
 
 # Shimmer
 **Package: com.microsoft.fluentui.tokenized.shimmer**\
@@ -720,6 +859,11 @@ Create a Shimmer effect
 | shimmerTokens | ShimmerTokens? | Token values for shimmer. | No | null |
 
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| `cornerRadius` | Returns the corner radius used for a Shimmer control. | `Dp` |
+| `knockoutEffectColor` | Returns the color used for the knockout effect in a Shimmer control. | `Color` |
+| `color` | Returns the color used for the shimmer effect in a Shimmer control. | `Color` |
 
 # Snackbar
 **Package: com.microsoft.fluentui.tokenized.notification**\
@@ -735,6 +879,14 @@ Snackbar are transient Notification control used to deliver information which ca
 | snackbarTokens | SnackBarTokens? | Optional Tokens to redesign Snackbar. | No | null |
 
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| `backgroundBrush` | Returns the brush used for the background of a SnackBar control. | `Brush` |
+| `iconColor` | Returns the color used for the icon in a SnackBar control. | `Color` |
+| `titleTypography` | Returns the text style used for the title in a SnackBar control. | `TextStyle` |
+| `subtitleTypography` | Returns the text style used for the subtitle in a SnackBar control. | `TextStyle` |
+| `leftIconSize` | Returns the size used for the left icon in a SnackBar control. | `Dp` |
+| `dismissIconSize` | Returns the size used for the dismiss icon in a SnackBar control. | `Dp` |
 
 # Tab Bar
 **Package: com.microsoft.fluentui.tokenized.navigation**\
@@ -751,8 +903,11 @@ TabBar displays tabs that are arranged horizontally.
 | tabItemTokens | TabItemTokens? | [TabItemTokens] to apply on tabs. | No | null |
 | tabBarTokens | TabBarTokens? | Provide appearance values. If not provided then tokens will be picked from AppThemeController. | No | null |
 
-
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| topBorderColor | Returns the color of the top border of the tab bar. | Color |
+| topBorderWidth | Returns the width of the top border of the tab bar. | Dp |
 
 # Text Field
 **Package: com.microsoft.fluentui.tokenized.controls**\
@@ -782,3 +937,25 @@ Whenever the user edits the text, onValueChange is called with the most up to da
 | textFieldTokens | TextFieldTokens? | Optional Tokens to customize appearance of TextField
 
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| backgroundBrush | Returns the brush used for the background of the text field. | Brush |
+| leadingIconColor | Returns the color of the leading icon in the text field. | Color |
+| cursorColor | Returns the brush used for the cursor in the text field. | Brush |
+| dividerColor | Returns the brush used for the divider in the text field. | Brush |
+| labelColor | Returns the color of the label in the text field. | Color |
+| labelTypography | Returns the typography of the label in the text field. | TextStyle |
+| assistiveTextColor | Returns the color of the assistive text in the text field. | Color |
+| assistiveTextTypography | Returns the typography of the assistive text in the text field. | TextStyle |
+| hintColor | Returns the color of the hint text in the text field. | Color |
+| hintTextTypography | Returns the typography of the hint text in the text field. | TextStyle |
+| inputTextColor | Returns the color of the input text in the text field. | Color |
+| inputTextTypography | Returns the typography of the input text in the text field. | TextStyle |
+| trailingAccessoryTextColor | Returns the color of the trailing accessory text in the text field. | Color |
+| trailingAccessoryTextTypography | Returns the typography of the trailing accessory text in the text field. | TextStyle |
+| leftRightPadding | Returns the padding values for the left and right sides of the text field. | PaddingValues |
+| labelPadding | Returns the padding values for the label in the text field. | PaddingValues |
+| assistiveTextPadding | Returns the padding values for the assistive text in the text field. | PaddingValues |
+| leadingIconSize | Returns the size of the leading icon in the text field. | Dp |
+| trailingIconSize | Returns the size of the trailing icon in the text field. | Dp |
+| strokeWidth | Returns the stroke width used for the text field. | Dp |
