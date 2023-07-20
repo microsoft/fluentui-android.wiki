@@ -591,7 +591,7 @@ TabBar displays tabs that are arranged horizontally.
 
 ### Control Tokens
 
-# Tab Bar
+# Text Field
 **Package: com.microsoft.fluentui.tokenized.controls**\
 \
 API to create a customized TextField for users to edit text via software and hardware keyboard
