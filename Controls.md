@@ -484,16 +484,76 @@ API to create a searchbar. This control takes input from user's keyboard and run
 
 # Segmented Control
 **Package: com.microsoft.fluentui.tokenized.demos**\
-\
 
 ## Pill Button
+API to create Pill shaped Button which will further be used in tabs and bars.
 ### Params
 | Parameters | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
 | --- | --- | --- | --- | --- |
 | pillMetaData | PillMetaData | Metadata for a single pill. | Yes | N/A |
 | modifier | Modifier | Optional Modifier to customize the design and behaviour of pill button. | No | Modifier |
 | style | FluentStyle | Color Scheme of pill shaped button. | No | FluentStyle.Neutral |
-| interactionSource | MutableInteractionSource | Interaction Source Object to handle gestures. | No | MutableInteractionSource |
+| interactionSource | MutableInteractionSource | Interaction Source Object to handle gestures. | No | remember { MutableInteractionSource() } |
 | pillButtonTokens | PillButtonTokens? | Tokens to customize the design of pill button. | No | null |
+
+### Control Tokens
+
+## Pill Bar
+PI to create Bar of Pill button. The PillBar control is a linear set of two or more PillButton, each of which functions as a mutually exclusive button. PillBar are commonly used as filter for search results.
+### Params
+| Parameters | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
+| --- | --- | --- | --- | --- |
+| metadataList | MutableList<PillMetaData> | - | Yes | N/A |
+| modifier | Modifier | - | No | Modifier |
+| style | FluentStyle | - | No | FluentStyle.Neutral |
+| showBackground | Boolean | - | No | false |
+| pillButtonTokens | PillButtonTokens? | - | No | null |
+| pillBarTokens | PillBarTokens? | - | No | null |
+
+### Control Tokens
+
+## Pill tabs
+API to create PillTabs. The PillTabs control is a linear set of two or more PillButton, each of which functions as a mutually exclusive button. Within the control, all PillButton are equal in width. PillTabs are often used to display different views.
+
+### Params
+| Parameters | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
+| --- | --- | --- | --- | --- |
+| metadataList | MutableList<PillMetaData> | List of [PillMetaData] which contains information for all buttons in Tab. | Yes | N/A |
+| modifier | Modifier | Optional Modifier for PillTabs. | No | Modifier |
+| selectedIndex | Int | Index of the PillButton to be selected. | No | 0 |
+| scrollable | Boolean | Boolean to make Tab scrollable. Only used if more than 4 items in [metadataList]. PillTabs start working as PillBar in case conditions meet. | No | false |
+| style | FluentStyle | Style of PillTabs and inherent PillButtons. | No | FluentStyle.Neutral |
+| pillButtonTokens | PillButtonTokens? | Tokens to provide appearance value to PillButton. | No | null |
+| tabsTokens | PillTabsTokens? | Tokens to provide appearance value to PillTabs. | No | null |
+
+
+### Control Tokens
+
+## Pill Switch
+API to create PillSwitches. The PillSwitch control is a linear set of two or more PillButton, each of which functions as a mutually exclusive button. PillSwitches are used to toggling between two views.
+
+### Params
+| Parameters | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
+| --- | --- | --- | --- | --- |
+| metadataList | MutableList<PillMetaData> | List of [PillMetaData] which contains information for all buttons in Tab. | Yes | N/A |
+| modifier | Modifier | Optional Modifier for Tabs. | No | Modifier |
+| selectedIndex | Int | Index of the PillButton to be selected. | No | 0 |
+| style | FluentStyle | Style of Tabs and inherent PillButtons. | No | FluentStyle.Neutral |
+| pillButtonTokens | PillButtonTokens? | Tokens to provide appearance value to PillButton. | No | null |
+| pillSwitchTokens | PillSwitchTokens? | Tokens to provide appearance value to PillSwitch. | No | null |
+
+### Control Tokens
+
+# Shimmer
+**Package: com.microsoft.fluentui.tokenized.shimmer**\
+\
+Create a Shimmer effect
+
+### Params
+| Parameters | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
+| --- | --- | --- | --- | --- |
+| modifier | Modifier | Modifier for shimmer. | No | Modifier |
+| shape | ShimmerShape | Shape of the shimmer. See [ShimmerShape] for shapes. | No | ShimmerShape.Box |
+| shimmerTokens | ShimmerTokens? | Token values for shimmer. | No | null |
 
 ### Control Tokens
