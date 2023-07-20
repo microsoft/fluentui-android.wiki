@@ -259,3 +259,20 @@ A citation is used to refer a certain text or a quotation from another source. I
 | citationTokens | CitationTokens? | Optional tokens to customize appearance. | No | null |
 
 ### Control Tokens
+
+# Contextual Command Bar
+**Package: com.microsoft.fluentui.tokenized.contextualcommandbar**\
+\
+Generate a Contextual Command Bar. This is a horizontally scrollable bar which is made up of [CommandGroup]. Command group internally is a group of [CommandItem] which can be used to create onClick and onLongClick based buttons. It also consist of an optional icon based action button which can be placed at either side of the CCB. If enabled, by default this button acts as a Keyboard Dismiss button.
+
+### Params
+| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
+| --- | --- | --- | --- | --- |
+| groups | List<CommandGroup> | List of Groups to be created in a context. | Yes | N/A |
+| modifier | Modifier | Optional Modifier for CCB. | No | Modifier |
+| actionButtonPosition | ActionButtonPosition | Enum to specify if we will have an Action Button and its position. | No | ActionButtonPosition.End |
+| actionButtonIcon | FluentIcon | FluentIcon for The Action Button Icon. | No | FluentIcon(CCBIcons.Keyboarddismiss, contentDescription = LocalContext.current.resources.getString(R.string.fluentui_dismiss)) |
+| scrollable | Boolean | Boolean value to specify if CCB has fixed or infinite width(Scrollable). Use false to create a fixed non scrollable CCB. Command groups widths will adhere to the weights set in [CommandGroup] weight parameter. Use true to have a scrollable CCB. [CommandGroup] weight parameter is ignored. | No | true |
+| contextualCommandBarTokens | ContextualCommandBarTokens? | Token to provide appearance values to Avatar. | No | null |
+
+### Control Tokens
