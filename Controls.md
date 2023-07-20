@@ -103,7 +103,7 @@ API to create a Toggle Switch. This switch toggles state on tap and swipe gestur
 
 ## Check Box
 API to create a checkbox. A checkbox is a type of button that lets the user choose between two opposite states, actions, or values. A selected checkbox is considered on when it contains a checkmark and off when it's empty. A checkbox is almost always followed by a title unless it appears in a checklist.
-### Parameters
+### Params
 | Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
 | --- | --- | --- | --- | --- |
 | onCheckedChange | ((Boolean) -> Unit) | Function to be invoked when checked state changes. | Yes | N/A |
@@ -115,7 +115,7 @@ API to create a checkbox. A checkbox is a type of button that lets the user choo
 
 ## Radio Button
 API to create a Radio Button. A Radio selection lets user choose one option out of all values. This API provides a single instance of radio button and not a group.
-### Parameter
+### Params
 | Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
 | --- | --- | --- | --- | --- |
 | onClick | (() -> Unit) | OnClick method to be invoked when clicked on the radio button. | Yes | N/A |
@@ -126,9 +126,9 @@ API to create a Radio Button. A Radio selection lets user choose one option out 
 | radioButtonTokens | RadioButtonTokens? | Tokens for customizing Radio buttons. | No | null |
 
 # Bottom Drawer
-**Package: com.microsoft.fluentui.tokenized.drawer
+**Package: com.microsoft.fluentui.tokenized.drawer**\
 \
-### Parameter
+### Params
 | Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
 | --- | --- | --- | --- | --- |
 | modifier | Modifier | Optional modifier for the drawer. | No | Modifier |
@@ -141,7 +141,7 @@ API to create a Radio Button. A Radio selection lets user choose one option out 
 | drawerContent | @Composable () -> Unit | Composable that represents content inside the drawer. | Yes | N/A |
 
 # Button
-**Package: com.microsoft.fluentuidemo.demos
+**Package: com.microsoft.fluentuidemo.demos**\
 \
 API to create a button, containing icon as well as text.
 ### Params
