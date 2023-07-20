@@ -101,6 +101,19 @@ API to create a Toggle Switch. This switch toggles state on tap and swipe gestur
 | interactionSource | MutableInteractionSource | Interaction Source for user interactions. | No | remember { MutableInteractionSource() } |
 | switchTokens | ToggleSwitchTokens? | Tokens to customize Toggle Switch's design. | No | null |
 
+## Check Box
+**Package: com.microsoft.fluentui.tokenized.controls**\
+\
+API to create a checkbox. A checkbox is a type of button that lets the user choose between two opposite states, actions, or values. A selected checkbox is considered on when it contains a checkmark and off when it's empty. A checkbox is almost always followed by a title unless it appears in a checklist.
+| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
+| --- | --- | --- | --- | --- |
+| onCheckedChange | ((Boolean) -> Unit) | Function to be invoked when checked state changes. | Yes | N/A |
+| modifier | Modifier | Optional Modifier for CheckBox. | No | Modifier |
+| enabled | Boolean | Boolean for enabling/disabling CheckBox. | No | true |
+| checked | Boolean | Boolean for checked state of control. | No | false |
+| interactionSource | MutableInteractionSource | Interaction source for User gesture Management. | No | remember { MutableInteractionSource() } |
+| checkBoxTokens | CheckBoxTokens? | Tokens for customizing CheckBox design. | No | null |
+
 # Button
 **Package: com.microsoft.fluentui.tokenized.controls**\
 \
@@ -133,7 +146,7 @@ API to create a button, containing icon as well as text.
 | spacing | Sets the spacing between icon and text | Dp |
 | fixedHeight | Sets the height for the button | Dp |
 
-# FloatingActionButton
+## FloatingActionButton
 **Package: com.microsoft.fluentui.tokenized.controls**\
 \
 API to create a Floating Action Button. This button has elevation and can be expanded and collapsed. In expanded state, Icon + Text are displayed. In collapsed state, only icon is displayed.
