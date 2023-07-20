@@ -89,7 +89,18 @@ Generate an AvatarCarousel. This is a horizontally scrollable bar which is made 
 | enablePresence | Boolean | enable/disable presence indicator on avatar | No | false |
 | avatarTokens | AvatarTokens? | Token to provide appearance values to Avatar | No | null |
 | avatarCarouselTokens | AvatarCarouselTokens? | Token to provide appearance values to Avatar Carousel | No | null |
+
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| `avatarSize` | Returns the size of the avatar | `AvatarSize` |
+| `backgroundBrush` | Returns the background brush | `StateBrush` |
+| `textColor` | Returns the text color | `StateColor` |
+| `subTextColor` | Returns the subtext color | `StateColor` |
+| `textTypography` | Returns the typography style of the text | `TextStyle` |
+| `subTextTypography` | Returns the typography style of the subtext | `TextStyle` |
+| `padding` | Returns the padding | `Dp` |
+
 # Avatar Group
 **Package: com.microsoft.fluentui.tokenized.persona**\
 \
@@ -105,7 +116,16 @@ API to create a group of Avatar. This can be done in 2 formats, AvatarGroupStyle
 | enablePresence | Boolean | Enable/Disable Presence Indicator in Avatars. Works only for [AvatarGroupStyle.Pile] | No | false |
 | avatarToken | AvatarTokens? | Token to provide appearance values to Avatar | No | null |
 | avatarGroupToken | AvatarGroupTokens? | Token to provide appearance values to AvatarGroup | No | null |
+
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| avatarSize | Returns the size of the avatar | Dp |
+| fontInfo | Returns the text style for the avatar | TextStyle |
+| spacing | Returns the spacing between avatars | Dp |
+| pilePadding | Returns the padding for a pile of avatars | Dp |
+| avatarSize | Returns the size of the avatar | Dp |
+
 # Badge
 **Package: com.microsoft.fluentui.tokenized.notification**\
 \
@@ -120,6 +140,13 @@ Badge represents dynamic information such as a number of pending requests on tab
 | badgeTokens | BadgeTokens | BadgeTokens provide appearance values. If not provided then tokens will be picked from AppThemeController. | No | null |
 
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| backgroundBrush | Returns the brush for the badge background | Brush |
+| textColor | Returns the color for the badge text | Color |
+| typography | Returns the text style for the badge | TextStyle |
+| padding | Returns the padding for the badge | PaddingValues |
+| borderStroke | Returns the border stroke for the badge | BorderStroke |
 
 # Basic Controls
 
@@ -136,7 +163,9 @@ API to create a Toggle Switch. This switch toggles state on tap and swipe gestur
 | checkedState | Boolean | Boolean representing current state of switch. | No | false |
 | interactionSource | MutableInteractionSource | Interaction Source for user interactions. | No | remember { MutableInteractionSource() } |
 | switchTokens | ToggleSwitchTokens? | Tokens to customize Toggle Switch's design. | No | null |
+
 ### Control Tokens
+
 
 ## Check Box
 API to create a checkbox. A checkbox is a type of button that lets the user choose between two opposite states, actions, or values. A selected checkbox is considered on when it contains a checkmark and off when it's empty. A checkbox is almost always followed by a title unless it appears in a checklist.
