@@ -490,10 +490,10 @@ API to create a searchbar. This control takes input from user's keyboard and run
 ### Params
 | Parameters | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
 | --- | --- | --- | --- | --- |
-| pillMetaData | [PillMetaData] | Metadata for a single pill. | Yes | N/A |
+| pillMetaData | PillMetaData | Metadata for a single pill. | Yes | N/A |
 | modifier | Modifier | Optional Modifier to customize the design and behaviour of pill button. | No | Modifier |
-| style | FluentStyle | Color Scheme of pill shaped button. | No | [FluentStyle.Neutral] |
+| style | FluentStyle | Color Scheme of pill shaped button. | No | FluentStyle.Neutral |
 | interactionSource | MutableInteractionSource | Interaction Source Object to handle gestures. | No | MutableInteractionSource |
-| pillButtonTokens | PillButtonTokens | Tokens to customize the design of pill button. | No | null |
+| pillButtonTokens | PillButtonTokens? | Tokens to customize the design of pill button. | No | null |
 
 ### Control Tokens
