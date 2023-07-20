@@ -101,6 +101,7 @@ API to create a Toggle Switch. This switch toggles state on tap and swipe gestur
 | checkedState | Boolean | Boolean representing current state of switch. | No | false |
 | interactionSource | MutableInteractionSource | Interaction Source for user interactions. | No | remember { MutableInteractionSource() } |
 | switchTokens | ToggleSwitchTokens? | Tokens to customize Toggle Switch's design. | No | null |
+### Control Tokens
 
 ## Check Box
 API to create a checkbox. A checkbox is a type of button that lets the user choose between two opposite states, actions, or values. A selected checkbox is considered on when it contains a checkmark and off when it's empty. A checkbox is almost always followed by a title unless it appears in a checklist.
@@ -113,6 +114,7 @@ API to create a checkbox. A checkbox is a type of button that lets the user choo
 | checked | Boolean | Boolean for checked state of control. | No | false |
 | interactionSource | MutableInteractionSource | Interaction source for User gesture Management. | No | remember { MutableInteractionSource() } |
 | checkBoxTokens | CheckBoxTokens? | Tokens for customizing CheckBox design. | No | null |
+### Control Tokens
 
 ## Radio Button
 API to create a Radio Button. A Radio selection lets user choose one option out of all values. This API provides a single instance of radio button and not a group.
@@ -125,6 +127,7 @@ API to create a Radio Button. A Radio selection lets user choose one option out 
 | selected | Boolean | Boolean for setting selected state in radio Button. | No | false |
 | interactionSource | MutableInteractionSource | Interaction Source for user gesture management. | No | remember { MutableInteractionSource() } |
 | radioButtonTokens | RadioButtonTokens? | Tokens for customizing Radio buttons. | No | null |
+### Control Tokens
 
 # Bottom Drawer
 **Package: com.microsoft.fluentui.tokenized.drawer**
@@ -140,6 +143,7 @@ API to create a Radio Button. A Radio selection lets user choose one option out 
 | showHandle | Boolean | If true drawer handle would be visible. The default value is true. | No | true |
 | drawerTokens | DrawerTokens? | Tokens to provide appearance values. If not provided then drawer tokens will be picked from [FluentTheme]. | No | null |
 | drawerContent | @Composable () -> Unit | Composable that represents content inside the drawer. | Yes | N/A |
+### Control Tokens
 
 # Button
 **Package: com.microsoft.fluentuidemo.demos**\
@@ -189,4 +193,26 @@ API to create a Floating Action Button. This button has elevation and can be exp
 | icon | ImageVector | ImageVector for Icon to be displayed. | No | null |
 | text | string | String to be displayed. | No | null |
 | fabTokens | FABTokens | Tokens to customize design of FAB. | No | null |
+### Control Tokens
+
+# Bottom Sheet
+**Package: com.microsoft.fluentui.tokenized.bottomsheet**\
+\
+Bottom sheets present a set of choices while blocking interaction with the rest of the screen. They are an alternative to inline menus and simple dialogs, providing additional room for content, iconography, and actions.
+ 
+### Params
+| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
+| --- | --- | --- | --- | --- |
+| sheetContent | @Composable () -> Unit | The content of the BottomSheet. | Yes | N/A |
+| modifier | Modifier | Optional [Modifier] for the entire component. | No | Modifier |
+| sheetState | BottomSheetState | The state of the bottom sheet. | No | rememberBottomSheetState(BottomSheetValue.Hidden) |
+| expandable | Boolean | If true BottomSheet would expand on drag else BottomSheet open till peeked/wrapped height. The default value is true | No | true |
+| peekHeight | Dp | The visible height of the BottomSheet in [BottomSheetValue.Shown] state. The peek height should be less than or equal to half screen height. If more than half of the screen height provided, then peek height would be consider half of the screen height. | No | 110.dp |
+| scrimVisible | Boolean | Create obscures background when scrim visible set to true when the BottomSheet expand. Scrim also blocks interaction with the rest of the screen when visible. The default value is true | No | true |
+| showHandle | Boolean | If true, the handle would be visible on top of the BottomSheet. The default value is true. | No | true |
+| slideOver | Boolean | If true, then sheetContent would be drawn in full length & it just get slided in the visible region. If false then, the sheetContainer placed at the bottom & its height could be at peekHeight, fullheight or hidden when dragged by Handle or swipe down. | No | true |
+| bottomSheetTokens | BottomSheetTokens? | Tokens to provide appearance values. If not provided then bottomSheet tokens will be picked from [AppThemeController]. | No | null |
+| content | @Composable () -> Unit | The content of rest of the screen. | Yes | N/A |
+
+
 ### Control Tokens
