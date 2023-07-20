@@ -455,3 +455,26 @@ This component provides API to put together several compose components to constr
 | content | @Composable (PaddingValues) -> Unit | The content of the scaffold | Yes | N/A |
 
 ### Control Tokens
+
+# Search Bar
+
+### Params
+| Parameters | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
+| --- | --- | --- | --- | --- |
+| onValueChange | (String, Person?) -> Unit | Lambda function against which the input text is run. | Yes | N/A |
+| modifier | Modifier | Optional modifier for Searchbar. | No | Modifier |
+| enabled | Boolean | Boolean to enable/disable the CTAs on Searchbar. | No | false |
+| style | FluentStyle | Color Scheme to be applied to Searchbar. | No | FluentStyle.Neutral |
+| keyboardOptions | KeyboardOptions | Keyboard Configuration Options for Input Text Field. | No | KeyboardOptions |
+| keyboardActions | KeyboardActions | Configures keyboards response w.r.t. user interactions. | No | KeyboardActions |
+| searchHint | String | String provided as hint on SearchBar. | No | "Search" |
+| focusByDefault | Boolean | Boolean which allows Searchbar to be initially composed in focused state. | No | false |
+| loading | Boolean | Boolean to display progress indicator on SearchBar. | No | false |
+| selectedPerson | Person? | Person object which has to be displayed as a Persona Chip. | No | null |
+| personaChipOnClick | (() -> Unit)? | OnClick Behaviour for above persona chip. | No | null |
+| microphoneCallback | (() -> Unit)? | Callback to be provided to microphone icon, available at right side. | No | null |
+| navigationIconCallback | (() -> Unit)? | Callback to be provided to navigation icon, present at left side. | No | null |
+| rightAccessoryIcon | FluentIcon? | [FluentIcon] Object which is displayed on the right side of microphone. | No | null |
+| searchBarTokens | SearchBarTokens? | Tokens which help in customizing appearance of search bar. | No | null |
+
+### Control Tokens
