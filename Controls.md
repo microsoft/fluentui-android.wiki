@@ -325,3 +325,19 @@ A standard UI label consisting of a simple text.
 | labelTokens | LabelTokens? | Option tokens for label styling | No | null |
 
 ### Control Tokens
+
+# Menu
+Menu changes its positioning depending on the available space, always trying to be fully visible It will try to expand horizontally, depending on layout direction, to the end of its parent, then to the start of its parent, and then screen end-aligned. When it is screen end-aligned, sideMargin values applied to have gap from screen edge. Vertically, it will try to expand to the bottom of its parent, then from the top of its parent, then covering parent at center, and then screen top-aligned. An offset can be provided to adjust the positioning of the menu for cases when the layout bounds of its parent do not coincide with its visual bounds. Note the offset will be applied in the direction in which the menu will decide to expand.
+
+### Params
+| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
+| --- | --- | --- | --- | --- |
+| opened | Boolean | Whether the menu is currently open and visible to the user | Yes | N/A |
+| onDismissRequest | () -> Unit | Called when the user requests to dismiss the menu, such as by tapping outside the menu's bounds | Yes | N/A |
+| modifier | Modifier | Optional modifier for Menu | No | Modifier |
+| offset | DpOffset | [DpOffset] to be added to the position of the menu | No | DpOffset(0.dp, 0.dp) |
+| properties | PopupProperties | Tokens to provide appearance values. If not provided then menu token will be picked from [FluentTheme.controlTokens] | No | PopupProperties(focusable = true) |
+| menuTokens | MenuTokens? | N/A | No | ColorStyle.Primary |
+| content | @Composable () -> Unit | Composable that represents content inside the Menu | Yes | @Composable () -> Unit |
+
+### Control Tokens
