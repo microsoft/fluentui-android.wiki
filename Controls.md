@@ -165,7 +165,11 @@ API to create a Toggle Switch. This switch toggles state on tap and swipe gestur
 | switchTokens | ToggleSwitchTokens? | Tokens to customize Toggle Switch's design. | No | null |
 
 ### Control Tokens
-
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| trackColor | Returns the color of the track for a toggle switch. | StateColor |
+| knobColor | Returns the color of the knob for a toggle switch. | StateColor |
+| elevation | Returns the elevation of a toggle switch. | StateElevation |
 
 ## Check Box
 API to create a checkbox. A checkbox is a type of button that lets the user choose between two opposite states, actions, or values. A selected checkbox is considered on when it contains a checkmark and off when it's empty. A checkbox is almost always followed by a title unless it appears in a checklist.
@@ -178,7 +182,13 @@ API to create a checkbox. A checkbox is a type of button that lets the user choo
 | checked | Boolean | Boolean for checked state of control. | No | false |
 | interactionSource | MutableInteractionSource | Interaction source for User gesture Management. | No | remember { MutableInteractionSource() } |
 | checkBoxTokens | CheckBoxTokens? | Tokens for customizing CheckBox design. | No | null |
+
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| backgroundBrush | Returns the background brush for a check box. | StateBrush |
+| iconColor | Returns the color of the check box icon. | StateColor |
+| borderStroke | Returns the border stroke for a check box. | StateBorderStroke |
 
 ## Radio Button
 API to create a Radio Button. A Radio selection lets user choose one option out of all values. This API provides a single instance of radio button and not a group.
@@ -192,6 +202,10 @@ API to create a Radio Button. A Radio selection lets user choose one option out 
 | interactionSource | MutableInteractionSource | Interaction Source for user gesture management. | No | remember { MutableInteractionSource() } |
 | radioButtonTokens | RadioButtonTokens? | Tokens for customizing Radio buttons. | No | null |
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| backgroundBrush | Returns the background brush for a radio button. | StateBrush |
+| iconColor | Returns the color of the radio button icon. | StateColor |
 
 # Bottom Drawer
 **Package: com.microsoft.fluentui.tokenized.drawer**
@@ -207,7 +221,15 @@ API to create a Radio Button. A Radio selection lets user choose one option out 
 | showHandle | Boolean | If true drawer handle would be visible. The default value is true. | No | true |
 | drawerTokens | DrawerTokens? | Tokens to provide appearance values. If not provided then drawer tokens will be picked from [FluentTheme]. | No | null |
 | drawerContent | @Composable () -> Unit | Composable that represents content inside the drawer. | Yes | N/A |
+
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| backgroundBrush | Returns the background brush for a drawer. | Brush |
+| handleColor | Returns the color of the handle for a drawer. | Color |
+| elevation | Returns the elevation of a drawer. | Dp |
+| scrimColor | Returns the color of the scrim for a drawer. | Color |
+| scrimOpacity | Returns the opacity of the scrim for a drawer. | Float |
 
 # Bottom Sheet
 **Package: com.microsoft.fluentui.tokenized.bottomsheet**\
@@ -229,6 +251,14 @@ Bottom sheets present a set of choices while blocking interaction with the rest 
 | content | @Composable () -> Unit | The content of rest of the screen. | Yes | N/A |
 
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| backgroundBrush | Returns the background brush for a bottom sheet. | Brush |
+| handleColor | Returns the color of the handle for a bottom sheet. | Color |
+| elevation | Returns the elevation of a bottom sheet. | Dp |
+| cornerRadius | Returns the corner radius of a bottom sheet. | Dp |
+| scrimColor | Returns the color of the scrim for a bottom sheet. | Color |
+| scrimOpacity | Returns the opacity of the scrim for a bottom sheet. | Float |
 
 # Button
 **Package: com.microsoft.fluentuidemo.demos**\
@@ -278,7 +308,23 @@ API to create a Floating Action Button. This button has elevation and can be exp
 | icon | ImageVector | ImageVector for Icon to be displayed. | No | null |
 | text | string | String to be displayed. | No | null |
 | fabTokens | FABTokens | Tokens to customize design of FAB. | No | null |
+
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| iconColor | Returns the color of the icon for a FAB. | StateColor |
+| textColor | Returns the color of the text for a FAB. | StateColor |
+| backgroundBrush | Returns the background brush for a FAB. | StateBrush |
+| borderStroke | Returns the border stroke for a FAB. | StateBorderStroke |
+| iconSize | Returns the size of the icon for a FAB. | Dp |
+| typography | Returns the typography for the text on a FAB. | TextStyle |
+| iconPadding | Returns the padding around the icon on a FAB. | PaddingValues |
+| textPadding | Returns the padding around the text on a FAB. | PaddingValues |
+| spacing | Returns the spacing between the icon and text on a FAB. | Dp |
+| fixedHeight | Returns the fixed height of a FAB. | Dp |
+| minWidth | Returns the minimum width of a FAB. | Dp |
+| elevation | Returns the elevation of a FAB. | StateElevation |
+
 
 # Basic Card
 **Package: com.microsoft.fluentui.tokenized.controls**\
@@ -293,6 +339,13 @@ Cards are flexible containers that group related content and actions together. T
 | content | @Composable () -> Unit | Content for the card | Yes | N/A |
 
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| backgroundBrush | Returns the background brush for a basic card. | Brush |
+| cornerRadius | Returns the corner radius of a basic card. | Dp |
+| elevation | Returns the elevation of a basic card. | Dp |
+| borderColor | Returns the border color of a basic card. | Color |
+| borderStrokeWidth | Returns the border stroke width of a basic card. | Dp |
 
 # Card Nudge
 **Package: com.microsoft.fluentui.tokenized.notification**\
@@ -308,6 +361,20 @@ A card nudge is a short message that helps people discover what they can do in a
 | cardNudgeTokens | CardNudgeTokens? | Optional Tokens for customizing CardNudge. | No | N/A |
 
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| backgroundBrush | Returns the background brush for a card nudge. | Brush |
+| iconColor | Returns the color of the icons on a card nudge. | Color |
+| accentColor | Returns the accent color for a card nudge. | Color |
+| iconBackgroundBrush | Returns the background brush for the icons on a card nudge. | Brush |
+| titleTypography | Returns the typography for the title on a card nudge. | TextStyle |
+| accentTypography | Returns the typography for the accent text on a card nudge. | TextStyle |
+| subtitleTypography | Returns the typography for the subtitle on a card nudge. | TextStyle |
+| borderStrokeColor | Returns the color of the border stroke for a card nudge. | Color |
+| borderSize | Returns the size of the border for a card nudge. | Dp |
+| leftIconSize | Returns the size of the left icon on a card nudge. | Dp |
+| leftIconBackgroundSize | Returns the size of the background for the left icon on a card nudge. | Dp |
+| dismissIconSize | Returns the size of the dismiss icon on a card nudge. | Dp |
 
 # Citation
 **Package: com.microsoft.fluentui.tokenized.notification**\
@@ -323,6 +390,15 @@ A citation is used to refer a certain text or a quotation from another source. I
 | citationTokens | CitationTokens? | Optional tokens to customize appearance. | No | null |
 
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| backgroundBrush | Returns the background brush for a citation. | Brush |
+| cornerRadius | Returns the corner radius of a citation. | Dp |
+| borderBrush | Returns the border brush for a citation. | Brush |
+| borderStrokeWidth | Returns the border stroke width of a citation. | Dp |
+| textColor | Returns the text color of a citation. | Color |
+| textTypography | Returns the typography of the text on a citation. | TextStyle |
+| textPadding | Returns the padding around the text on a citation. | PaddingValues |
 
 # Contextual Command Bar
 **Package: com.microsoft.fluentui.tokenized.contextualcommandbar**\
@@ -340,6 +416,29 @@ Generate a Contextual Command Bar. This is a horizontally scrollable bar which i
 | contextualCommandBarTokens | ContextualCommandBarTokens? | Token to provide appearance values to Avatar. | No | null |
 
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| `actionButtonBackgroundBrush(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns a brush for the background of the action button. | `Brush` |
+| `actionButtonIconColor(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the color of the icon on the action button. | `Color` |
+| `actionButtonIconPadding(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the padding values for the icon on the action button. | `PaddingValues` |
+| `actionButtonGradient(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns a list of colors for the gradient on the action button. | `List<Color>` |
+| `actionButtonGradientWidth(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the width of the gradient on the action button. | `Dp` |
+| `contextualCommandBarBackgroundBrush(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns a brush for the background of the contextual command bar. | `Brush` |
+| `itemBorderRadius(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the border radius for the items in the contextual command bar. | `Dp` |
+| `groupBorderRadius(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the border radius for the groups in the contextual command bar. | `Dp` |
+| `buttonSpacing(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the spacing between buttons in the contextual command bar. | `Dp` |
+| `buttonPadding(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the padding values for the buttons in the contextual command bar. | `Dp` |
+| `buttonMinWidth(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the minimum width of the buttons in the contextual command bar. | `Dp` |
+| `groupSpacing(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the spacing between groups in the contextual command bar. | `Dp` |
+| `iconSize(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the size of the icons in the contextual command bar. | `Dp` |
+| `iconVerticalPadding(contextualCommandBarInfo)` | Returns the vertical padding values for the icons in the contextual command bar. | `Dp` |
+| `typography(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the text style for the contextual command bar. | `TextStyle` |
+| `itemIconHorizontalPadding(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the horizontal padding values for the icons in the items of the contextual command bar. | `Dp` |
+| `groupIconHorizontalPadding(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns the horizontal padding values for the icons in the groups of the contextual command bar. | `Dp` |
+| `buttonBackgroundBrush(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns a state brush for the background of the buttons in the contextual command bar. | `StateBrush` |
+| `iconColor(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns a state color for the icons in the contextual command bar. | `StateColor` |
+| `focusStroke(contextualCommandBarInfo: ContextualCommandBarInfo)` | Returns a list of border strokes for the focus state of the buttons in the contextual command bar. | `List<BorderStroke>` |
+
 **Package: com.microsoft.fluentui.tokenized.menu**\
 \
 Create a dialog with the given content. The dialog does not fill the screen and is normally used for modal events that require users to take an action before they can proceed.
