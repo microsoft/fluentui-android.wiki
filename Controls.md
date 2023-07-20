@@ -22,7 +22,25 @@ An app bar appears at the top of an app screen, below the status bar, and enable
 | appTitleDelta | Float | Ratio of opening of appTitle | No | 1.0F |
 | accessoryDelta | Float | Ratio of opening of accessory View | No | 1.0F |
 | appBarTokens | AppBarTokens? | Optional Tokens for App Bar to customize it | No | null |
+
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| backgroundBrush | Returns the background brush for the app bar based on the provided AppBarInfo. | Brush |
+| navigationIconColor | Returns the color of the navigation icon for the app bar based on the provided AppBarInfo. | Color |
+| titleIconColor | Returns the color of the title icon for the app bar based on the provided AppBarInfo. | Color |
+| subtitleIconColor | Returns the color of the subtitle icon for the app bar based on the provided AppBarInfo. | Color |
+| titleTextColor | Returns the color of the title text for the app bar based on the provided AppBarInfo. | Color |
+| titleTypography | Returns the text style of the title text for the app bar based on the provided AppBarInfo. | TextStyle |
+| subtitleTypography | Returns the text style of the subtitle text for the app bar based on the provided AppBarInfo. | TextStyle |
+| leftIconSize | Returns the size of the left icon for the app bar based on the provided AppBarInfo. | Dp |
+| titleIconSize | Returns the size of the title icon for the app bar based on the provided AppBarInfo. | Dp |
+| subtitleIconSize | Returns the size of the subtitle icon for the app bar based on the provided AppBarInfo. | Dp |
+| navigationIconPadding | Returns the padding of the navigation icon for the app bar based on the provided AppBarInfo. | PaddingValues |
+| textPadding | Returns the padding of the text for the app bar based on the provided AppBarInfo. | PaddingValues |
+| height | Returns the height of the app bar based on the provided AppBarInfo. | Dp |
+
+
 # Avatar
 **Package: com.microsoft.fluentui.tokenized.persona**\
 \
