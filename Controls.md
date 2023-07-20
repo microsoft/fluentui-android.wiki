@@ -59,6 +59,23 @@ API to generate an avatar for a Person. Avatar behavior uses person image(if ava
 | cutoutContentDescription | String? | accessibility description for the cutout | No | null |
 | avatarToken | AvatarTokens? | Token to provide appearance values to Avatar | No | null |
 ### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| `avatarStyle` | Returns style | `AvatarStyle` |
+| `fontTypography` | Returns typography | `TextStyle` |
+| `avatarSize` | Returns size | `Dp` |
+| `icon` | Returns icon | `ImageVector` |
+| `foregroundColor` | Returns foreground color | `Color` |
+| `backgroundBrush` | Returns background brush | `Brush` |
+| `presenceIcon` | Returns presence icon | `FluentIcon` |
+| `presenceOffset` | Returns presence offset | `DpOffset` |
+| `cornerRadius` | Returns corner radius | `Dp` |
+| `borderStroke` | Returns border stroke | `List<BorderStroke>` |
+| `cutoutCornerRadius` | Returns cutout corner radius | `Dp` |
+| `cutoutBackgroundColor` | Returns cutout background color | `Color` |
+| `cutoutBorderColor` | Returns cutout border color | `Color` |
+| `cutoutIconSize` | Returns cutout icon size | `Dp` |
+
 # Avatar Carousel
 **Package: com.microsoft.fluentui.tokenized.persona**\
 \
