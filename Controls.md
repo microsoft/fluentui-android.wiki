@@ -316,7 +316,7 @@ Drawer block interaction with the rest of an app’s content with a scrim. They 
 A standard UI label consisting of a simple text.
 
 ### Params
-| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
+| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Paramters |
 | --- | --- | --- | --- | --- |
 | text | String | Label text | Yes | N/A |
 | textStyle | TypographyTokens | Text styling for the text. Default [TypographyTokens.Display] | No | TypographyTokens.Display |
