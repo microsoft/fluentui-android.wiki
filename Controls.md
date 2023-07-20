@@ -390,3 +390,22 @@ A customized  list item. Can be a Single or multiline Avatar item. Size of the p
 | personaChipTokens | PersonaChipTokens? | Optional tokens for persona chip | No | null |
 
 ### Control Tokens
+
+# Persona List
+**Package: com.microsoft.fluentui.tokenized.persona**\
+\
+A customized  list of personas. Can be a Single or multiline Persona.
+### Params
+| Parameters | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
+| --- | --- | --- | --- | --- |
+| personas | List\<Persona> | List of [Persona] | Yes | N/A |
+| modifier | Modifier | Optional modifier for List item. | No | Modifier |
+| border | BorderType | [BorderType] Optional border for the list item. | No | NoBorder |
+| borderInset | BorderInset | [BorderInset]Optional borderInset for list item. | No | null |
+| enableAvatarActivityRings | Boolean | if avatar activity rings are enabled/disabled | No | false |
+| enableAvatarPresence | Boolean | if avatar presence is enabled/disabled | No | true |
+| textAccessibilityProperties | (SemanticsPropertyReceiver.() -> Unit)? | Accessibility properties for the text in list item. | No | null |
+| avatarTokens | AvatarTokens? | tokens for the avatar in [Person] | No | null |
+| personaListTokens | ListItemTokens? | tokens for the persona list | No | null |
+
+### Control Tokens
