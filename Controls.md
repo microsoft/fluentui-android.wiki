@@ -127,8 +127,8 @@ API to create a Radio Button. A Radio selection lets user choose one option out 
 | radioButtonTokens | RadioButtonTokens? | Tokens for customizing Radio buttons. | No | null |
 
 # Bottom Drawer
-**Package: com.microsoft.fluentui.tokenized.drawer**\
-\
+**Package: com.microsoft.fluentui.tokenized.drawer**
+
 ### Params
 | Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
 | --- | --- | --- | --- | --- |
