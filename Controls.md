@@ -370,3 +370,23 @@ A customized  list item. Can be a Single or multiline Avatar item. Size of the p
 | personaTokens | ListItemTokens? | tokens for the persona | No | null |
 
 ### Control token
+
+# Persona Chip
+**Package: com.microsoft.fluentui.tokenized.persona**\
+\
+[PersonaChip] is a compact representations of entities(most commonly, people)that can be types in, deleted or dragged easily.
+### Params
+| Parameters | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
+| --- | --- | --- | --- | --- |
+| person | Person | Person data for the persona chip | Yes | N/A |
+| modifier | Modifier | Modifier for the persona chip | No | Modifier |
+| style | PersonaChipStyle | Optional persona chip style. See [PersonaChipStyle] | No | PersonaChipStyle.Neutral |
+| size | PersonaChipSize | Option persona chip size. See [PersonaChipSize] | No | Medium |
+| enabled | Boolean | Whether persona chip is enabled or disabled. Enabled by default. | No | true |
+| selected | Boolean | Whether persona chip is selected or unselected. Unselected by default. | No | false |
+| onClick | (() -> Unit)? | onClick action for persona chip | No | null |
+| onCloseClick | (() -> Unit)? | onClick action for close button. This action is performed after the chip is selected and on the close icon | No | null |
+| interactionSource | MutableInteractionSource | Optional interactionSource | No | remember { MutableInteractionSource() } |
+| personaChipTokens | PersonaChipTokens? | Optional tokens for persona chip | No | null |
+
+### Control Tokens
