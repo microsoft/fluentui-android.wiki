@@ -90,7 +90,7 @@ Badge represents dynamic information such as a number of pending requests on tab
 **Package: com.microsoft.fluentui.tokenized.controls**\
 \
 API to create a Toggle Switch. This switch toggles state on tap and swipe gestures. The two states of toggle are mutually exclusive.
-
+## Toggle Switch
 ### Params
 | Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
 | --- | --- | --- | --- | --- |
