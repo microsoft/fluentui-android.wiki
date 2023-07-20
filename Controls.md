@@ -127,12 +127,12 @@ API to create a Floating Action Button. This button has elevation and can be exp
 | fabTokens | FABTokens | Tokens to customize design of FAB. | No | null |
 ### Control Tokens
 
-#Basic Controls
+# Basic Controls
 **Package: com.microsoft.fluentui.tokenized.controls**\
 \
 API to create a Toggle Switch. This switch toggles state on tap and swipe gestures. The two states of toggle are mutually exclusive.
 
-###Params
+### Params
 | Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
 | --- | --- | --- | --- | --- |
 | modifier | Modifier | Optional modifier for Toggle Switch. | No | Modifier |
