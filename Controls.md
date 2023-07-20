@@ -229,3 +229,18 @@ Cards are flexible containers that group related content and actions together. T
 | content | @Composable () -> Unit | Content for the card | Yes | N/A |
 
 ### Control Tokens
+
+# Card Nudge
+**Package: com.microsoft.fluentui.tokenized.notification**\
+\
+A card nudge is a short message that helps people discover what they can do in an app. It appears at the top of a screen, beneath the navigation bar, and pushes all other content below it. Card nudges are helpful for sending reminders and recommendations, but they don’t necessarily relates to someone’s current task.
+
+### Params
+| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
+| --- | --- | --- | --- | --- |
+| metadata | CardNudgeMetaData | [CardNudgeMetaData] Storing the information for the Nudge to be displayed. | Yes | N/A |
+| modifier | Modifier | Optional Modifier to be applied to CardNudge. | No | Modifier |
+| outlineMode | Boolean | Boolean for enabling outline on CardNudge. Default: [false] | No | false |
+| cardNudgeTokens | CardNudgeTokens? | Optional Tokens for customizing CardNudge. | No | N/A |
+
+### Control Tokens
