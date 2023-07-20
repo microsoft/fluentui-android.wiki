@@ -557,7 +557,7 @@ A customized  list item. Can be a Single or multiline Avatar item. Size of the p
 | avatarTokens | AvatarTokens? | tokens for the avatar in [Person] | No | null |
 | personaTokens | ListItemTokens? | tokens for the persona | No | null |
 
-### Control token
+### Control Tokens
 #### Avatar Tokens
 | Token | Description | Return Type |
 |-------|-------------|-------------|
@@ -910,8 +910,7 @@ TabBar displays tabs that are arranged horizontally.
 # Text Field
 **Package: com.microsoft.fluentui.tokenized.controls**\
 \
-API to create a customized TextField for users to edit text via software and hardware keyboard
- * which has support for label, assistive text, error strings.
+API to create a customized TextField for users to edit text via software and hardware keyboard which has support for label, assistive text, error strings.
 Whenever the user edits the text, onValueChange is called with the most up to date string with which developer is expected to update their state. It is crucial that the value provided in the onValueChange is fed back into BasicTextField in order to have the final state of the text being displayed.
 
 ### Params
