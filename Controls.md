@@ -409,3 +409,31 @@ A customized  list of personas. Can be a Single or multiline Persona.
 | personaListTokens | ListItemTokens? | tokens for the persona list | No | null |
 
 ### Control Tokens
+
+# Progress Indicator
+**Package: com.microsoft.fluentui.tokenized.progress**\
+\
+## Linear Progress Indicator
+Create a Determinate Linear Progress Indicator
+### Params
+| Parameters | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
+| --- | --- | --- | --- | --- |
+| progress | Float | Progress of the progress indicator. 0.0 represents no progress and 1.0 represents full progress. | Yes | N/A |
+| linearProgressIndicatorHeight | LinearProgressIndicatorHeight | Optional width of the progress indicator | No | LinearProgressIndicatorHeight.XXXSmall |
+| modifier | Modifier | Modifier for linear progress indicator | No | Modifier |
+| linearProgressIndicatorTokens | LinearProgressIndicatorTokens? | Token values for linear progress indicator | No | null |
+
+### Control Tokens
+
+## Circular Progress Indicator
+Create a Determinate Circular Progress Indicator
+### Params
+| Parameters | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
+| --- | --- | --- | --- | --- |
+| progress | Float | Progress of the progress indicator. 0.0 represents no progress and 1.0 represents full progress. | Yes | N/A |
+| size | CircularProgressIndicatorSize | Optional size of the circular progress indicator | No | CircularProgressIndicatorHeight.XXXSmall |
+| modifier | Modifier | Modifier for circular progress indicator | No | Modifier |
+| style | FluentStyle | Style of progress indicator. Default: [FluentStyle.Neutral] | No | FluentStyle.Neutral |
+| circularProgressIndicatorTokens | CircularProgressIndicatorTokens? | Token values for circular progress indicator | No | null |
+
+### Control Tokens
