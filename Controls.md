@@ -145,6 +145,27 @@ API to create a Radio Button. A Radio selection lets user choose one option out 
 | drawerContent | @Composable () -> Unit | Composable that represents content inside the drawer. | Yes | N/A |
 ### Control Tokens
 
+# Bottom Sheet
+**Package: com.microsoft.fluentui.tokenized.bottomsheet**\
+\
+Bottom sheets present a set of choices while blocking interaction with the rest of the screen. They are an alternative to inline menus and simple dialogs, providing additional room for content, iconography, and actions.
+ 
+### Params
+| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
+| --- | --- | --- | --- | --- |
+| sheetContent | @Composable () -> Unit | The content of the BottomSheet. | Yes | N/A |
+| modifier | Modifier | Optional [Modifier] for the entire component. | No | Modifier |
+| sheetState | BottomSheetState | The state of the bottom sheet. | No | rememberBottomSheetState(BottomSheetValue.Hidden) |
+| expandable | Boolean | If true BottomSheet would expand on drag else BottomSheet open till peeked/wrapped height. The default value is true | No | true |
+| peekHeight | Dp | The visible height of the BottomSheet in [BottomSheetValue.Shown] state. The peek height should be less than or equal to half screen height. If more than half of the screen height provided, then peek height would be consider half of the screen height. | No | 110.dp |
+| scrimVisible | Boolean | Create obscures background when scrim visible set to true when the BottomSheet expand. Scrim also blocks interaction with the rest of the screen when visible. The default value is true | No | true |
+| showHandle | Boolean | If true, the handle would be visible on top of the BottomSheet. The default value is true. | No | true |
+| slideOver | Boolean | If true, then sheetContent would be drawn in full length & it just get slided in the visible region. If false then, the sheetContainer placed at the bottom & its height could be at peekHeight, fullheight or hidden when dragged by Handle or swipe down. | No | true |
+| bottomSheetTokens | BottomSheetTokens? | Tokens to provide appearance values. If not provided then bottomSheet tokens will be picked from [AppThemeController]. | No | null |
+| content | @Composable () -> Unit | The content of rest of the screen. | Yes | N/A |
+
+### Control Tokens
+
 # Button
 **Package: com.microsoft.fluentuidemo.demos**\
 \
@@ -195,24 +216,16 @@ API to create a Floating Action Button. This button has elevation and can be exp
 | fabTokens | FABTokens | Tokens to customize design of FAB. | No | null |
 ### Control Tokens
 
-# Bottom Sheet
-**Package: com.microsoft.fluentui.tokenized.bottomsheet**\
+# Basic Card
+**Package: com.microsoft.fluentui.tokenized.controls**\
 \
-Bottom sheets present a set of choices while blocking interaction with the rest of the screen. They are an alternative to inline menus and simple dialogs, providing additional room for content, iconography, and actions.
- 
+Cards are flexible containers that group related content and actions together. They reveal more information upon interaction. A Basic card is a card with an empty container and basic elevation and radius.
+
 ### Params
 | Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
 | --- | --- | --- | --- | --- |
-| sheetContent | @Composable () -> Unit | The content of the BottomSheet. | Yes | N/A |
-| modifier | Modifier | Optional [Modifier] for the entire component. | No | Modifier |
-| sheetState | BottomSheetState | The state of the bottom sheet. | No | rememberBottomSheetState(BottomSheetValue.Hidden) |
-| expandable | Boolean | If true BottomSheet would expand on drag else BottomSheet open till peeked/wrapped height. The default value is true | No | true |
-| peekHeight | Dp | The visible height of the BottomSheet in [BottomSheetValue.Shown] state. The peek height should be less than or equal to half screen height. If more than half of the screen height provided, then peek height would be consider half of the screen height. | No | 110.dp |
-| scrimVisible | Boolean | Create obscures background when scrim visible set to true when the BottomSheet expand. Scrim also blocks interaction with the rest of the screen when visible. The default value is true | No | true |
-| showHandle | Boolean | If true, the handle would be visible on top of the BottomSheet. The default value is true. | No | true |
-| slideOver | Boolean | If true, then sheetContent would be drawn in full length & it just get slided in the visible region. If false then, the sheetContainer placed at the bottom & its height could be at peekHeight, fullheight or hidden when dragged by Handle or swipe down. | No | true |
-| bottomSheetTokens | BottomSheetTokens? | Tokens to provide appearance values. If not provided then bottomSheet tokens will be picked from [AppThemeController]. | No | null |
-| content | @Composable () -> Unit | The content of rest of the screen. | Yes | N/A |
-
+| modifier | Modifier | Modifier for the card | No | Modifier |
+| basicCardTokens | BasicCardTokens? | Optional tokens for customizing the card | No | null |
+| content | @Composable () -> Unit | Content for the card | Yes | N/A |
 
 ### Control Tokens
