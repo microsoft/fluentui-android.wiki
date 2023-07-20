@@ -327,6 +327,8 @@ A standard UI label consisting of a simple text.
 ### Control Tokens
 
 # Menu
+**Package: com.microsoft.fluentui.tokenized.menu**\
+\
 Menu changes its positioning depending on the available space, always trying to be fully visible It will try to expand horizontally, depending on layout direction, to the end of its parent, then to the start of its parent, and then screen end-aligned. When it is screen end-aligned, sideMargin values applied to have gap from screen edge. Vertically, it will try to expand to the bottom of its parent, then from the top of its parent, then covering parent at center, and then screen top-aligned. An offset can be provided to adjust the positioning of the menu for cases when the layout bounds of its parent do not coincide with its visual bounds. Note the offset will be applied in the direction in which the menu will decide to expand.
 
 ### Params
@@ -341,3 +343,26 @@ Menu changes its positioning depending on the available space, always trying to 
 | content | @Composable () -> Unit | Composable that represents content inside the Menu | Yes | @Composable () -> Unit |
 
 ### Control Tokens
+
+# Persona
+**Package: com.microsoft.fluentui.tokenized.persona**\
+\
+A customized  list item. Can be a Single or multiline Avatar item. Size of the persona is based on the texts provided
+### Params
+| Parameters | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
+| --- | --- | --- | --- | --- |
+| person | Person | person details like avatar | Yes | N/A |
+| modifier | Modifier | Optional modifier for List item. | No | ModifieR |
+| primaryText | String | Primary text. | Yes | N/A |
+| secondaryText | String? | Optional secondaryText or a subtitle. | No | null |
+| tertiaryText | String? | Optional tertiary text or a footer. | No | null |
+| onClick | (() -> Unit)? | Optional onClick action for list item. | No | null |
+| border | BorderType | Optional border for the list item. | No | NoBorder |
+| borderInset | BorderInset | Optional borderInset for list item. | No | None |
+| enabled | Boolean | Optional enable/disable List item | No | true |
+| enableAvatarActivityRings | Boolean | if avatar activity rings are enabled/disabled | No | false |
+| enableAvatarPresence | Boolean | if avatar presence is enabled/disabled | No | true |
+| avatarTokens | AvatarTokens? | tokens for the avatar in [Person] | No | null |
+| personaTokens | ListItemTokens? | tokens for the persona | No | null |
+
+### Control token
