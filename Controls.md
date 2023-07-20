@@ -105,6 +105,7 @@ API to create a Toggle Switch. This switch toggles state on tap and swipe gestur
 **Package: com.microsoft.fluentui.tokenized.controls**\
 \
 API to create a checkbox. A checkbox is a type of button that lets the user choose between two opposite states, actions, or values. A selected checkbox is considered on when it contains a checkmark and off when it's empty. A checkbox is almost always followed by a title unless it appears in a checklist.
+### Parameters
 | Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
 | --- | --- | --- | --- | --- |
 | onCheckedChange | ((Boolean) -> Unit) | Function to be invoked when checked state changes. | Yes | N/A |
