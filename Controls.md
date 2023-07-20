@@ -89,8 +89,8 @@ Badge represents dynamic information such as a number of pending requests on tab
 # Basic Controls
 **Package: com.microsoft.fluentui.tokenized.controls**\
 \
-API to create a Toggle Switch. This switch toggles state on tap and swipe gestures. The two states of toggle are mutually exclusive.
 ## Toggle Switch
+API to create a Toggle Switch. This switch toggles state on tap and swipe gestures. The two states of toggle are mutually exclusive.
 ### Params
 | Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
 | --- | --- | --- | --- | --- |
@@ -102,8 +102,6 @@ API to create a Toggle Switch. This switch toggles state on tap and swipe gestur
 | switchTokens | ToggleSwitchTokens? | Tokens to customize Toggle Switch's design. | No | null |
 
 ## Check Box
-**Package: com.microsoft.fluentui.tokenized.controls**\
-\
 API to create a checkbox. A checkbox is a type of button that lets the user choose between two opposite states, actions, or values. A selected checkbox is considered on when it contains a checkmark and off when it's empty. A checkbox is almost always followed by a title unless it appears in a checklist.
 ### Parameters
 | Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
@@ -115,8 +113,35 @@ API to create a checkbox. A checkbox is a type of button that lets the user choo
 | interactionSource | MutableInteractionSource | Interaction source for User gesture Management. | No | remember { MutableInteractionSource() } |
 | checkBoxTokens | CheckBoxTokens? | Tokens for customizing CheckBox design. | No | null |
 
+## Radio Button
+API to create a Radio Button. A Radio selection lets user choose one option out of all values. This API provides a single instance of radio button and not a group.
+### Parameter
+| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
+| --- | --- | --- | --- | --- |
+| onClick | (() -> Unit) | OnClick method to be invoked when clicked on the radio button. | Yes | N/A |
+| modifier | Modifier | Optional modifier for Radio Button. | No | Modifier |
+| enabled | Boolean | Boolean for enabling/disabling Radio Button. | No | true |
+| selected | Boolean | Boolean for setting selected state in radio Button. | No | false |
+| interactionSource | MutableInteractionSource | Interaction Source for user gesture management. | No | remember { MutableInteractionSource() } |
+| radioButtonTokens | RadioButtonTokens? | Tokens for customizing Radio buttons. | No | null |
+
+# Bottom Drawer
+**Package: com.microsoft.fluentui.tokenized.drawer
+\
+### Parameter
+| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
+| --- | --- | --- | --- | --- |
+| modifier | Modifier | Optional modifier for the drawer. | No | Modifier |
+| drawerState | DrawerState | State of the drawer. | No | rememberDrawerState() |
+| slideOver | Boolean | If true, then BottomDrawer would be drawn in full length & only covering up to half screen when open & it get slided more in the visible region on expand. If false then, the BottomDrawer end at the bottom & hence the content get only the visible region height to draw itself. The default value is true. | No | true |
+| expandable | Boolean | If true drawer would expand on drag else drawer open till fixed/wrapped height. The default value is true. | No | true |
+| scrimVisible | Boolean | Create obscures background when scrim visible set to true when the drawer is open. The default value is true. | No | true |
+| showHandle | Boolean | If true drawer handle would be visible. The default value is true. | No | true |
+| drawerTokens | DrawerTokens? | Tokens to provide appearance values. If not provided then drawer tokens will be picked from [FluentTheme]. | No | null |
+| drawerContent | @Composable () -> Unit | Composable that represents content inside the drawer. | Yes | N/A |
+
 # Button
-**Package: com.microsoft.fluentui.tokenized.controls**\
+**Package: com.microsoft.fluentuidemo.demos
 \
 API to create a button, containing icon as well as text.
 ### Params
