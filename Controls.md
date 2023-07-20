@@ -457,17 +457,20 @@ This component provides API to put together several compose components to constr
 ### Control Tokens
 
 # Search Bar
+**Package: com.microsoft.fluentui.tokenized.tokenized**\
+\
+API to create a searchbar. This control takes input from user's keyboard and runs it against a lambda function provided by user to generate results. It allows user to select a person and display in the form of a persona chip.
 
 ### Params
 | Parameters | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
 | --- | --- | --- | --- | --- |
 | onValueChange | (String, Person?) -> Unit | Lambda function against which the input text is run. | Yes | N/A |
 | modifier | Modifier | Optional modifier for Searchbar. | No | Modifier |
-| enabled | Boolean | Boolean to enable/disable the CTAs on Searchbar. | No | false |
+| enabled | Boolean | Boolean to enable/disable the CTAs on Searchbar. | No | true |
 | style | FluentStyle | Color Scheme to be applied to Searchbar. | No | FluentStyle.Neutral |
 | keyboardOptions | KeyboardOptions | Keyboard Configuration Options for Input Text Field. | No | KeyboardOptions |
 | keyboardActions | KeyboardActions | Configures keyboards response w.r.t. user interactions. | No | KeyboardActions |
-| searchHint | String | String provided as hint on SearchBar. | No | "Search" |
+| searchHint | String | String provided as hint on SearchBar. | No | Search |
 | focusByDefault | Boolean | Boolean which allows Searchbar to be initially composed in focused state. | No | false |
 | loading | Boolean | Boolean to display progress indicator on SearchBar. | No | false |
 | selectedPerson | Person? | Person object which has to be displayed as a Persona Chip. | No | null |
@@ -476,5 +479,21 @@ This component provides API to put together several compose components to constr
 | navigationIconCallback | (() -> Unit)? | Callback to be provided to navigation icon, present at left side. | No | null |
 | rightAccessoryIcon | FluentIcon? | [FluentIcon] Object which is displayed on the right side of microphone. | No | null |
 | searchBarTokens | SearchBarTokens? | Tokens which help in customizing appearance of search bar. | No | null |
+
+### Control Tokens
+
+# Segmented Control
+**Package: com.microsoft.fluentui.tokenized.demos**\
+\
+
+## Pill Button
+### Params
+| Parameters | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
+| --- | --- | --- | --- | --- |
+| pillMetaData | [PillMetaData] | Metadata for a single pill. | Yes | N/A |
+| modifier | Modifier | Optional Modifier to customize the design and behaviour of pill button. | No | Modifier |
+| style | FluentStyle | Color Scheme of pill shaped button. | No | [FluentStyle.Neutral] |
+| interactionSource | MutableInteractionSource | Interaction Source Object to handle gestures. | No | MutableInteractionSource |
+| pillButtonTokens | PillButtonTokens | Tokens to customize the design of pill button. | No | null |
 
 ### Control Tokens
