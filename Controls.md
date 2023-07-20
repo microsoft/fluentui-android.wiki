@@ -430,8 +430,7 @@ Generate a Contextual Command Bar. This is a horizontally scrollable bar which i
 | `buttonPadding` | Returns the padding values for the buttons in the contextual command bar. | `Dp` |
 | `buttonMinWidth` | Returns the minimum width of the buttons in the contextual command bar. | `Dp` |
 | `groupSpacing` | Returns the spacing between groups in the contextual command bar. | `Dp` |
-| `iconSize
-` | Returns the size of the icons in the contextual command bar. | `Dp` |
+| `iconSize` | Returns the size of the icons in the contextual command bar. | `Dp` |
 | `iconVerticalPadding` | Returns the vertical padding values for the icons in the contextual command bar. | `Dp` |
 | `typography` | Returns the text style for the contextual command bar. | `TextStyle` |
 | `itemIconHorizontalPadding` | Returns the horizontal padding values for the icons in the items of the contextual command bar. | `Dp` |
