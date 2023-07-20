@@ -437,3 +437,21 @@ Create a Determinate Circular Progress Indicator
 | circularProgressIndicatorTokens | CircularProgressIndicatorTokens? | Token values for circular progress indicator | No | null |
 
 ### Control Tokens
+
+# Scaffold
+**Package: com.microsoft.fluentui.tokenized.compose**\
+\
+Scaffold implements the basic visual layout structure.
+This component provides API to put together several compose components to construct your screen, by ensuring proper layout strategy for them and collecting necessary data so these components will work together correctly.
+### Params
+| Parameters | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
+| --- | --- | --- | --- | --- |
+| modifier | Modifier | The [Modifier] to be applied to this scaffold | No | Modifier |
+| topBar | @Composable () -> Unit | Top app bar of the screen, typically a [SmallTopAppBar] | No | {} |
+| bottomBar | @Composable () -> Unit | Bottom bar of the screen, typically a [NavigationBar] | No | {} |
+| snackbar | @Composable () -> Unit | Component to host [Snackbar]s that are pushed to be shown. | No | {} |
+| floatingActionButton | FabPosition | Main action button of the screen, typically a [FloatingActionButton] | No | FabPosition.End |
+| contentWindowInsets | WindowInsets | Window insets to be passed to [content] slot via [PaddingValues] params. Scaffold will take the insets into account from the top/bottom only if the [topBar]/[bottomBar] are not present, as the scaffold expect [topBar]/[bottomBar] to handle insets instead. | No | WindowInsets.systemBars |
+| content | @Composable (PaddingValues) -> Unit | The content of the scaffold | Yes | N/A |
+
+### Control Tokens
