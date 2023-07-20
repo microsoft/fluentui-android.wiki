@@ -557,3 +557,65 @@ Create a Shimmer effect
 | shimmerTokens | ShimmerTokens? | Token values for shimmer. | No | null |
 
 ### Control Tokens
+
+# Snackbar
+**Package: com.microsoft.fluentui.tokenized.notification**\
+\
+Snackbar are transient Notification control used to deliver information which can be timedout or
+ * can be cleared by user pressing the CTA or dismiss icon. Snackbar is rendered using [SnackbarMetadata] which saves all the information about it. Snackbar shows one message at a time and uses a [SnackbarState] to save all the requests. Multiple styles of Snackbar are supported using [SnackbarStyle].
+
+### Params
+| Parameters | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
+| --- | --- | --- | --- | --- |
+| snackbarState | SnackbarState | Queue to store all the Notification requests. | Yes | N/A |
+| modifier | Modifier | Optional modifier to be applied to Snackbar. | No | Modifier |
+| snackbarTokens | SnackBarTokens? | Optional Tokens to redesign Snackbar. | No | null |
+
+### Control Tokens
+
+# Tab Bar
+**Package: com.microsoft.fluentui.tokenized.navigation**\
+\
+TabBar displays tabs that are arranged horizontally.
+
+### Params
+| Parameters | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
+| --- | --- | --- | --- | --- |
+| tabDataList | List<TabData> | Provide list of [TabData] to create tabs. | Yes | N/A |
+| modifier | Modifier | The [Modifier] to be applied to this item. | No | Modifier |
+| selectedIndex | Int | Index of selected tab. This should be updated onClick of TabData & provide back to TabBar. | No | 0 |
+| tabTextAlignment | TabTextAlignment | Placement of text in Tab. | No | TabTextAlignment.VERTICAL |
+| tabItemTokens | TabItemTokens? | [TabItemTokens] to apply on tabs. | No | null |
+| tabBarTokens | TabBarTokens? | Provide appearance values. If not provided then tokens will be picked from AppThemeController. | No | null |
+
+
+### Control Tokens
+
+# Tab Bar
+**Package: com.microsoft.fluentui.tokenized.controls**\
+\
+API to create a customized TextField for users to edit text via software and hardware keyboard
+ * which has support for label, assistive text, error strings.
+Whenever the user edits the text, onValueChange is called with the most up to date string with which developer is expected to update their state. It is crucial that the value provided in the onValueChange is fed back into BasicTextField in order to have the final state of the text being displayed.
+
+### Params
+| Parameters | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
+| --- | --- | --- | --- | --- |
+| value | String | Input String text to be shown in TextField. | Yes | N/A |
+| onValueChange | ((String) -> Unit) | The callback that is triggered when the input service updates the text. An updated text comes as a parameter of the callback. | Yes | N/A |
+| modifier | Modifier | Optional modifier for the TextField. | No | Modifier |
+| hintText | String? | Hint to be shown on TextField. Displayed when [value] is empty and TextField doesn't have focus. | No | null |
+| label | String? | String which acts as a description for the TextField. | No | null |
+| assistiveText | String? | String which assists users with the TextField. | No | null |
+| trailingAccessoryText | String? | String to be placed towards the end of TextField as secondary text. | No | null |
+| errorString | String? | String to describe the error. TextField goes in error mode if this is provided. | No | null |
+| leadingRestIcon | ImageVector? | Icon which is displayed when the textField is in rest state. | No | null |
+| leadingFocusIcon | ImageVector? | Icon which is displayed when the textField is in focus state. | No | null |
+| leadingIconContentDescription | String? | String which acts as content description for leading icon. | No | null |
+| trailingAccessoryIcon | FluentIcon? | Icon which is displayed towards the end of textField and mainly acts as dismiss icon. | No | FluentIcon(SearchBarIcons.Dismisscircle, contentDescription = LocalContext.current.resources.getString(R.string.fluentui_clear_text)) |
+| keyboardOptions | KeyboardOptions | Software keyboard options that contains configuration such as [KeyboardType] and [ImeAction]. | No | KeyboardOptions() |
+| keyboardActions | KeyboardActions | When the input service emits an IME action, the corresponding callback is called. Note that this IME action may be different from what you specified in [KeyboardOptions.imeAction]. | No | KeyboardActions() |
+| visualTransformation | VisualTransformation | The visual transformation filter for changing the visual representation of the input. By default no visual transformation is applied. | No | VisualTransformation.None |
+| textFieldTokens | TextFieldTokens? | Optional Tokens to customize appearance of TextField
+
+### Control Tokens
