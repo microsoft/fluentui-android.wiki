@@ -292,3 +292,20 @@ Create a dialog with the given content. The dialog does not fill the screen and 
 | content | @Composable () -> Unit | Content to be displayed inside the dialog | Yes | N/A |
 
 ### Control Tokens
+
+# Drawer
+**Package: com.microsoft.fluentui.tokenized.drawer**\
+\
+Drawer block interaction with the rest of an app’s content with a scrim. They are elevated above most of the app’s UI and don’t affect the screen’s layout grid.
+
+### Params
+| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
+| --- | --- | --- | --- | --- |
+| modifier | Modifier | Optional modifier for the drawer | No | Modifier |
+| behaviorType | BehaviorType | Opening behaviour of drawer. Default is BOTTOM | No | BehaviorType.BOTTOM |
+| drawerState | DrawerState | State of the drawer | No | rememberDrawerState() |
+| scrimVisible | Boolean | Create obscures background when scrim visible set to true when the drawer is open. The default value is true | No | true |
+| drawerTokens | DrawerTokens? | Tokens to provide appearance values. If not provided then drawer tokens will be picked from [FluentTheme] | No | null |
+| drawerContent | @Composable () -> Unit | Composable that represents content inside the drawer | Yes | N/A |
+
+### Control Tokens
