@@ -3,7 +3,7 @@
 \
 An app bar appears at the top of an app screen, below the status bar, and enables navigation through a series of hierarchical screens. When a new screen is displayed, a back button, often labeled with the title of the previous screen, appears on the left side of the bar. Sometimes, the right side of a navigation bar contains a control, like an Edit or a Done button, for managing the content within the active view. In a split view, a navigation bar may appear in a single pane of the split view. Navigation bars are translucent, may have a background tint, and can be configured to hide when the keyboard is onscreen, a gesture occurs, or a view resizes.
 ### Params
-| Parameter | Type | Description | Is Parameter Mandatory | Default Value for Non-Mandatory Params |
+| Parameter | Type | Description | Is Parameter Mandatory | Default Value for Non-Mandatory Parameters |
 | --- | --- | --- | --- | --- |
 | title | String | Title Of the current page | Yes | N/A |
 | modifier | Modifier | Optional Modifier for updating appbar | No | Modifier |
@@ -77,7 +77,7 @@ API to create a group of Avatar. This can be done in 2 formats, AvatarGroupStyle
 Badge represents dynamic information such as a number of pending requests on tab.
 
 ### Params
-| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
+| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
 | --- | --- | --- | --- | --- |
 | modifier | Modifier | The [Modifier] to be applied to this item. | No | Modifier |
 | text | String? | Text to display, if not provided then it appear as dot. | No | null |
@@ -93,7 +93,7 @@ Badge represents dynamic information such as a number of pending requests on tab
 ## Toggle Switch
 API to create a Toggle Switch. This switch toggles state on tap and swipe gestures. The two states of toggle are mutually exclusive.
 ### Params
-| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
+| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
 | --- | --- | --- | --- | --- |
 | modifier | Modifier | Optional modifier for Toggle Switch. | No | Modifier |
 | onValueChange | ((Boolean) -> Unit) | Function to be invoked when state of switch changes. | Yes | N/A |
@@ -106,7 +106,7 @@ API to create a Toggle Switch. This switch toggles state on tap and swipe gestur
 ## Check Box
 API to create a checkbox. A checkbox is a type of button that lets the user choose between two opposite states, actions, or values. A selected checkbox is considered on when it contains a checkmark and off when it's empty. A checkbox is almost always followed by a title unless it appears in a checklist.
 ### Params
-| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
+| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
 | --- | --- | --- | --- | --- |
 | onCheckedChange | ((Boolean) -> Unit) | Function to be invoked when checked state changes. | Yes | N/A |
 | modifier | Modifier | Optional Modifier for CheckBox. | No | Modifier |
@@ -119,7 +119,7 @@ API to create a checkbox. A checkbox is a type of button that lets the user choo
 ## Radio Button
 API to create a Radio Button. A Radio selection lets user choose one option out of all values. This API provides a single instance of radio button and not a group.
 ### Params
-| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
+| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
 | --- | --- | --- | --- | --- |
 | onClick | (() -> Unit) | OnClick method to be invoked when clicked on the radio button. | Yes | N/A |
 | modifier | Modifier | Optional modifier for Radio Button. | No | Modifier |
@@ -133,7 +133,7 @@ API to create a Radio Button. A Radio selection lets user choose one option out 
 **Package: com.microsoft.fluentui.tokenized.drawer**
 
 ### Params
-| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
+| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
 | --- | --- | --- | --- | --- |
 | modifier | Modifier | Optional modifier for the drawer. | No | Modifier |
 | drawerState | DrawerState | State of the drawer. | No | rememberDrawerState() |
@@ -151,7 +151,7 @@ API to create a Radio Button. A Radio selection lets user choose one option out 
 Bottom sheets present a set of choices while blocking interaction with the rest of the screen. They are an alternative to inline menus and simple dialogs, providing additional room for content, iconography, and actions.
  
 ### Params
-| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
+| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
 | --- | --- | --- | --- | --- |
 | sheetContent | @Composable () -> Unit | The content of the BottomSheet. | Yes | N/A |
 | modifier | Modifier | Optional [Modifier] for the entire component. | No | Modifier |
@@ -171,7 +171,7 @@ Bottom sheets present a set of choices while blocking interaction with the rest 
 \
 API to create a button, containing icon as well as text.
 ### Params
-| Parameter | Type | Description | Is Parameter Mandatory | Default Value for non-mandatory params |
+| Parameter | Type | Description | Is Parameter Mandatory | Default Value for non-mandatory parameters |
 | --- | --- | --- | --- | --- |
 | onClick | function | OnClick behaviour for the button | Yes | N/A |
 | modifier | Modifier | Optional modifier for Button | No | Modifier|
@@ -203,7 +203,7 @@ API to create a button, containing icon as well as text.
 \
 API to create a Floating Action Button. This button has elevation and can be expanded and collapsed. In expanded state, Icon + Text are displayed. In collapsed state, only icon is displayed.
 ### Params
-| Parameter | Type | Description | Is Parameter Mandatory | Default Value for non-mandatory params |
+| Parameter | Type | Description | Is Parameter Mandatory | Default Value for non-mandatory parameters |
 | --- | --- | --- | --- | --- |
 | onClick | function | OnClick behaviour for the button | Yes | N/A |
 | modifier | Modifier | Optional Modifier for FAB | No | Modifier |
@@ -222,7 +222,7 @@ API to create a Floating Action Button. This button has elevation and can be exp
 Cards are flexible containers that group related content and actions together. They reveal more information upon interaction. A Basic card is a card with an empty container and basic elevation and radius.
 
 ### Params
-| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
+| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
 | --- | --- | --- | --- | --- |
 | modifier | Modifier | Modifier for the card | No | Modifier |
 | basicCardTokens | BasicCardTokens? | Optional tokens for customizing the card | No | null |
@@ -236,7 +236,7 @@ Cards are flexible containers that group related content and actions together. T
 A card nudge is a short message that helps people discover what they can do in an app. It appears at the top of a screen, beneath the navigation bar, and pushes all other content below it. Card nudges are helpful for sending reminders and recommendations, but they don’t necessarily relates to someone’s current task.
 
 ### Params
-| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
+| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
 | --- | --- | --- | --- | --- |
 | metadata | CardNudgeMetaData | [CardNudgeMetaData] Storing the information for the Nudge to be displayed. | Yes | N/A |
 | modifier | Modifier | Optional Modifier to be applied to CardNudge. | No | Modifier |
@@ -251,7 +251,7 @@ A card nudge is a short message that helps people discover what they can do in a
 A citation is used to refer a certain text or a quotation from another source. It contains a single text value, usually a number.
 
 ### Params
-| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
+| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
 | --- | --- | --- | --- | --- |
 | text | String | Text for the citation. Usually a number. | Yes | N/A |
 | onClick | (() -> Unit)? | onClick method for citation. Usually to provide the reference information. | No | null |
@@ -266,7 +266,7 @@ A citation is used to refer a certain text or a quotation from another source. I
 Generate a Contextual Command Bar. This is a horizontally scrollable bar which is made up of [CommandGroup]. Command group internally is a group of [CommandItem] which can be used to create onClick and onLongClick based buttons. It also consist of an optional icon based action button which can be placed at either side of the CCB. If enabled, by default this button acts as a Keyboard Dismiss button.
 
 ### Params
-| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
+| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
 | --- | --- | --- | --- | --- |
 | groups | List<CommandGroup> | List of Groups to be created in a context. | Yes | N/A |
 | modifier | Modifier | Optional Modifier for CCB. | No | Modifier |
@@ -283,7 +283,7 @@ Create a dialog with the given content. The dialog does not fill the screen and 
 # Dialog
 
 ### Params
-| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
+| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
 | --- | --- | --- | --- | --- |
 | onDismiss | () -> Unit | Execute any instruction when user tries to close the dialog. | Yes | N/A |
 | dialogProperties | DialogProperties | Optional modifier for dialog | No | DialogProperties(dismissOnBackPress = false, dismissOnClickOutside = false, securePolicy = SecureFlagPolicy.Inherit, usePlatformDefaultWidth = true) |
@@ -299,7 +299,7 @@ Create a dialog with the given content. The dialog does not fill the screen and 
 Drawer block interaction with the rest of an app’s content with a scrim. They are elevated above most of the app’s UI and don’t affect the screen’s layout grid.
 
 ### Params
-| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
+| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
 | --- | --- | --- | --- | --- |
 | modifier | Modifier | Optional modifier for the drawer | No | Modifier |
 | behaviorType | BehaviorType | Opening behaviour of drawer. Default is BOTTOM | No | BehaviorType.BOTTOM |
@@ -307,5 +307,21 @@ Drawer block interaction with the rest of an app’s content with a scrim. They 
 | scrimVisible | Boolean | Create obscures background when scrim visible set to true when the drawer is open. The default value is true | No | true |
 | drawerTokens | DrawerTokens? | Tokens to provide appearance values. If not provided then drawer tokens will be picked from [FluentTheme] | No | null |
 | drawerContent | @Composable () -> Unit | Composable that represents content inside the drawer | Yes | N/A |
+
+### Control Tokens
+
+# Label
+**Package: com.microsoft.fluentui.tokenized.controls**\
+\
+A standard UI label consisting of a simple text.
+
+### Params
+| Parameter | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory |
+| --- | --- | --- | --- | --- |
+| text | String | Label text | Yes | N/A |
+| textStyle | TypographyTokens | Text styling for the text. Default [TypographyTokens.Display] | No | TypographyTokens.Display |
+| colorStyle | ColorStyle | Color styling for the text. Default [ColorStyle.Primary] | No | ColorStyle.Primary |
+| modifier | Modifier | Optional modifier for Label | No | Modifier |
+| labelTokens | LabelTokens? | Option tokens for label styling | No | null |
 
 ### Control Tokens
