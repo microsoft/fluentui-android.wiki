@@ -960,7 +960,7 @@ Whenever the user edits the text, onValueChange is called with the most up to da
 # ToolTip
 **Package: com.microsoft.fluentui.tokenized.notification**\
 \
-ToolTipBox is a composable that shows a tooltip box with a title and a text anchor to its content.
+ToolTipBox is a composable that shows a tooltipContent anchored to its content.
 ### Params
 | Parameter             | Type                                    | Description                                                                                         | Is Parameter Mandatory | Default Value for Non-Mandatory Parameters |
 |-----------------------|-----------------------------------------|-----------------------------------------------------------------------------------------------------|------------------------|--------------------------------------------|
