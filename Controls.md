@@ -956,3 +956,35 @@ Whenever the user edits the text, onValueChange is called with the most up to da
 | leadingIconSize | Returns the size of the leading icon in the text field. | Dp |
 | trailingIconSize | Returns the size of the trailing icon in the text field. | Dp |
 | strokeWidth | Returns the stroke width used for the text field. | Dp |
+
+# ToolTip
+**Package: com.microsoft.fluentui.tokenized.notification**\
+\
+ToolTipBox is a composable that shows a tooltip box with a title and a text anchor to its content.
+### Params
+| Parameter             | Type                                    | Description                                                                                         | Is Parameter Mandatory | Default Value for Non-Mandatory Parameters |
+|-----------------------|-----------------------------------------|-----------------------------------------------------------------------------------------------------|------------------------|--------------------------------------------|
+| tooltipContent        | @Composable () -> Unit                  | The content of the tooltip box.                                                                     | Yes                    | N/A                                        |
+| tooltipState          | TooltipState                            | The state of the tooltip box.                                                                       | Yes                    | N/A                                        |
+| modifier              | Modifier                                | The modifier to be applied to the tooltip box.                                                      | No                     | Modifier                                   |
+| focusable             | Boolean                                 | Whether the tooltip box is focusable.                                                               | No                     | true                                       |
+| offset                | DpOffset                                | The offset of the tooltip box.                                                                      | No                     | DpOffset(0.dp, 0.dp)                        |
+| onDismissRequest      | (() -> Unit)?                           | The callback to be invoked when the tooltip box is dismissed.                                       | No                     | null                                       |
+| tooltipTokens         | TooltipTokens?                          | The tooltip tokens that are used to customize the tooltip box.                                      | No                     | null                                       |
+| content               | @Composable () -> Unit                  | The content of the tooltip box.                                                                     | Yes                    | N/A                                        |
+
+### Control Tokens
+| Token                   | Description of the Function                  | Return Type        |
+|-------------------------|-----------------------------------------------|--------------------|
+| backgroundBrush         | Provides the background brush for the tooltip.| Brush              |
+| tipColor                | Provides the color for the tooltip tip.      | Color              |
+| textColor               | Provides the text color for the tooltip.     | Color              |
+| textTypography         | Provides the text typography for the tooltip. | TextStyle          |
+| titleColor              | Provides the title color for the tooltip.    | Color              |
+| spacingTitleText        | Provides the spacing between title and text in the tooltip. | Dp       |
+| titleTypography        | Provides the title typography for the tooltip. | TextStyle       |
+| cornerRadius            | Provides the corner radius for the tooltip.  | Dp                 |
+| padding                 | Provides the padding values for the tooltip. | PaddingValues      |
+| elevation               | Provides the elevation for the tooltip.      | Dp                 |
+| margin                  | Provides the margin from screen edge for the tooltip. | Dp                 |
+| maxWidth                | Provides the maximum width for the tooltip.  | Dp                 |
