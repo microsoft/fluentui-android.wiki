@@ -1004,6 +1004,8 @@ Whenever the user edits the text, onValueChange is called with the most up to da
 | value | String | Input String text to be shown in TextField. | Yes | N/A |
 | onValueChange | ((String) -> Unit) | The callback that is triggered when the input service updates the text. An updated text comes as a parameter of the callback. | Yes | N/A |
 | modifier | Modifier | Optional modifier for the TextField. | No | Modifier |
+| readOnly | Boolean | Boolean to indicate if the TextField is editable or not. | No | false |
+| enabled | Boolean | Boolean to indicate if the TextField is enabled or not. | No | true |
 | hintText | String? | Hint to be shown on TextField. Displayed when [value] is empty and TextField doesn't have focus. | No | null |
 | label | String? | String which acts as a description for the TextField. | No | null |
 | assistiveText | String? | String which assists users with the TextField. | No | null |
@@ -1017,7 +1019,7 @@ Whenever the user edits the text, onValueChange is called with the most up to da
 | keyboardActions | KeyboardActions | When the input service emits an IME action, the corresponding callback is called. Note that this IME action may be different from what you specified in [KeyboardOptions.imeAction]. | No | KeyboardActions() |
 | visualTransformation | VisualTransformation | The visual transformation filter for changing the visual representation of the input. By default no visual transformation is applied. | No | VisualTransformation.None |
 | textFieldContentDescription | String? | custom content description for accessibility purposes | No | null |
-| decorationBox | @Composable ((@Composable () -> Unit) -> Unit)? | [composable lambda that allows you to add decorations around a text field | No | null |
+| decorationBox | @Composable ((@Composable () -> Unit) -> Unit)? | composable lambda that allows you to add decorations around a text field | No | null |
 | textFieldTokens | TextFieldTokens? | Optional Tokens to customize appearance of TextField
 
 ### Control Tokens
