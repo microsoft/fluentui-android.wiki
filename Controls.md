@@ -327,6 +327,35 @@ API to create a Floating Action Button. This button has elevation and can be exp
 | minWidth | Returns the minimum width of a FAB. | Dp |
 | elevation | Returns the elevation of a FAB. | StateElevation |
 
+# Basic Chip
+**Package: com.microsoft.fluentui.tokenized.controls**\
+\
+Chip is a compact representation of entities (most commonly, people) that can be typed in, deleted, or dragged easily.
+
+### Params
+
+| Parameter | Type | Description | Is Parameter Mandatory | Default Value for Non-Mandatory Parameters |
+| --- | --- | --- | --- | --- |
+| label | String | Label for the chip. | Yes | N/A |
+| modifier | Modifier | Modifier for the chip. | No | Modifier |
+| enabled | Boolean | Whether the chip is enabled or disabled. Enabled by default. | No | true |
+| selected | Boolean | Whether the chip is selected or unselected. Unselected by default. | No | false |
+| leadingAccessory | @Composable (() -> Unit)? | Leading accessory for the chip. | No | null |
+| trailingAccessory | @Composable (() -> Unit)? | Trailing accessory for the chip. | No | null |
+| onClick | () -> Unit | onClick action for the chip. | Yes | N/A |
+| interactionSource | InteractionSource? | Optional interactionSource. | No | null |
+| basicChipTokens | BasicChipTokens? | Optional tokens for the chip. | No | null |
+
+### Control Tokens
+
+| Token | Description | Return Type |
+| --- | --- | --- |
+| backgroundBrush | Returns the background brush for a basic chip. | StateBrush |
+| textColor | Returns the text color for a basic chip. | StateColor |
+| cornerRadius | Returns the corner radius of a basic chip. | Dp |
+| typography | Returns the typography for a basic chip. | TextStyle |
+| padding | Returns the padding values for a basic chip. | PaddingValues |
+| horizontalSpacing | Returns the horizontal spacing for a basic chip. | Dp |
 
 # Basic Card
 **Package: com.microsoft.fluentui.tokenized.controls**\
