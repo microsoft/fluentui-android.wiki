@@ -19,6 +19,7 @@ An app bar appears at the top of an app screen, below the status bar, and enable
 | rightAccessoryView | @Composable (RowScope.() -> Unit)? | Row Placeholder to be placed at right on AppTitle | No | null |
 | searchBar | @Composable (RowScope.() -> Unit)? | Composable to be placed as searchbar below appTitle | No | null |
 | bottomBar | @Composable (RowScope.() -> Unit)? | Composable to Be placed below appTitle | No | null |
+| bottomBorder | Boolean | Boolean to place a bottom border on AppBar. Applies only when searchBar and bottomBar are empty | No | true
 | appTitleDelta | Float | Ratio of opening of appTitle | No | 1.0F |
 | accessoryDelta | Float | Ratio of opening of accessory View | No | 1.0F |
 | appBarTokens | AppBarTokens? | Optional Tokens for App Bar to customize it | No | null |
