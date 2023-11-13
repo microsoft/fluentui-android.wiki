@@ -399,6 +399,7 @@ A card nudge is a short message that helps people discover what they can do in a
 |-------|-------------|-------------|
 | backgroundBrush | Returns the background brush for a card nudge. | Brush |
 | iconColor | Returns the color of the icons on a card nudge. | Color |
+| dismissIconColor | Returns the color of the dismiss Icon on a card nudge | Color |
 | accentColor | Returns the accent color for a card nudge. | Color |
 | iconBackgroundBrush | Returns the background brush for the icons on a card nudge. | Brush |
 | titleTypography | Returns the typography for the title on a card nudge. | TextStyle |
@@ -406,8 +407,8 @@ A card nudge is a short message that helps people discover what they can do in a
 | subtitleTypography | Returns the typography for the subtitle on a card nudge. | TextStyle |
 | borderStrokeColor | Returns the color of the border stroke for a card nudge. | Color |
 | borderSize | Returns the size of the border for a card nudge. | Dp |
-| leftIconSize | Returns the size of the left icon on a card nudge. | Dp |
-| leftIconBackgroundSize | Returns the size of the background for the left icon on a card nudge. | Dp |
+| iconSize | Returns the size of the icon on a card nudge. | Dp |
+| iconBackgroundSize | Returns the size of the background for the left icon on a card nudge. | Dp |
 | dismissIconSize | Returns the size of the dismiss icon on a card nudge. | Dp |
 
 # Citation
