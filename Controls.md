@@ -209,6 +209,27 @@ API to create a Radio Button. A Radio selection lets user choose one option out 
 | backgroundBrush | Returns the background brush for a radio button. | StateBrush |
 | iconColor | Returns the color of the radio button icon. | StateColor |
 
+# Banner
+**Package: com.microsoft.fluentui.tokenized.notification**
+
+A Banner displays a prominent message and related actions for users to address it. Banners are used to inform users about important changes or persistent conditions. They are non-modal, meaning users can either interact or ignore them and continue with their task.
+
+### Params
+| Parameter | Type | Description | Is Parameter Mandatory | Default Value for Non-Mandatory Parameters
+| -- | -- | -- | -- | -- |
+| text | String | The text to be displayed in the banner. | Yes | N/A |
+| modifier | Modifier | The modifier to be applied to the component. | No | Modifier |
+| isTextCentered | Boolean | Whether the text should be centered or not. Text is centered when there is no leading icon, action button, or accessory buttons. | No | false |
+| leadingIcon | @Composable (() -> Unit)? | The icon to be displayed before the text. | No | null |
+| actionButtonOnClick | () -> Unit | The callback to be invoked when the action button is clicked. | Yes | N/A |
+| actionButtonText | String? | The text to be displayed on the action button. ActionButtonIcon will be replaced when this is set. | No | null |
+| actionButtonIcon | @Composable (() -> Unit)? | The icon to be displayed on the action button. ActionButtonText should not be set to display the icon. | No | null |
+| accessoryTextButton1 | String? | The text to be displayed on the first accessory button. | No | null |
+| accessoryTextButton2 | String? | The text to be displayed on the second accessory button. | No | null |
+| accessoryTextButton1OnClick | () -> Unit | The callback to be invoked when the first accessory button is clicked. | No | null |
+| accessoryTextButton2OnClick | () -> Unit | The callback to be invoked when the second accessory button is clicked. | No | null |
+| bannerTokens | BannerTokens? | The tokens to be used to customize the component. | No | null |
+
 # Bottom Drawer
 **Package: com.microsoft.fluentui.tokenized.drawer**
 
