@@ -223,6 +223,8 @@ API to create a Radio Button. A Radio selection lets user choose one option out 
 | showHandle | Boolean | If true drawer handle would be visible. The default value is true. | No | true |
 | drawerTokens | DrawerTokens? | Tokens to provide appearance values. If not provided then drawer tokens will be picked from [FluentTheme]. | No | null |
 | drawerContent | @Composable () -> Unit | Composable that represents content inside the drawer. | Yes | N/A |
+| preventDismissalOnScrimClick | Boolean | when true, the drawer will not be dismissed when the scrim is clicked/ tapped | No | false |
+| onScrimClick | () -> Unit | callback to be invoked when the scrim is clicked | No | {} |
 
 ### Control Tokens
 | Token | Description | Return Type |
