@@ -538,10 +538,34 @@ Menu changes its positioning depending on the available space, always trying to 
 | `bottomMargin` | Returns the bottom margin of the menu. | `Dp` |
 | `sideMargin` | Returns the side margin of the menu. | `Dp` |
 
+# PeoplePicker
+**Package: com.microsoft.fluentui.tokenized.persona**\
+\
+API to create a customized PeoplePicker for users to add a list of PersonaChips.
+### Params
+Parameter | Type | Description | Is Parameter Mandatory | Default Value for Non-Mandatory Parameters
+-- | -- | -- | -- | --
+onChipCloseClick | ((PeoplePickerItemData) -> Unit)? | Callback triggered when a PersonaChip is closed. | No | null
+chipValidation | (Person) -> PersonaChipStyle | Callback triggered when a PersonaChip is added, used for validation. | No | { PersonaChipStyle.Neutral }
+onTextEntered | ((String) -> Unit)? | Callback triggered when the user clicks done on the keyboard. | No | null
+leadingAccessoryContent | (@Composable () -> Unit)? | Content to be placed towards the start of PeoplePicker. | No | null
+trailingAccessoryContent | (@Composable () -> Unit)? | Content to be placed towards the end of PeoplePicker. | No | null
+label | String? | Description for the PeoplePicker. | No | null
+assistiveText | String? | Assistance text for the PeoplePicker. | No | null
+errorString | String? | String to describe the error. PeoplePicker goes in error mode if this is provided. | No | null
+searchHint | String? | String to be shown as a hint when the PeoplePicker is in rest state. | No | null
+leadingRestIcon | ImageVector? | Icon displayed when the textField is in rest state. | No | null
+leadingFocusIcon | ImageVector? | Icon displayed when the textField is in focus state. | No | null
+leadingIconContentDescription | String? | Content description for leading icon. | No | null
+trailingAccessoryIcon | FluentIcon? | Icon displayed towards the end of textField and mainly acts as a dismiss icon. | No | FluentIcon(SearchBarIcons.Dismisscircle, contentDescription = LocalContext.current.resources.getString(R.string.fluentui_clear_text))
+peoplePickerContentDescription | String? | Content description for the PeoplePicker. Add content description for accessibility description. | No | null
+peoplePickerTokens | PeoplePickerTokens? | Customization options for the PeoplePicker. | No | null
+
+
 # Persona
 **Package: com.microsoft.fluentui.tokenized.persona**\
 \
-A customized  list item. Can be a Single or multiline Avatar item. Size of the persona is based on the texts provided
+A customized  list item. Can be a Single or multiline Avatar item. Size of the persona is based on the texts provided.
 ### Params
 | Parameters | Type | Description | Is Parameter Mandatory | Default value for Non-Mandatory Parameters |
 | --- | --- | --- | --- | --- |
