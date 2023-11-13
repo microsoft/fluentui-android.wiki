@@ -148,6 +148,7 @@ Badge represents dynamic information such as a number of pending requests on tab
 | typography | Returns the text style for the badge | TextStyle |
 | padding | Returns the padding for the badge | PaddingValues |
 | borderStroke | Returns the border stroke for the badge | BorderStroke |
+| cornerRadius | Returns the corner radius for the badge | Dp |
 
 # Basic Controls
 
