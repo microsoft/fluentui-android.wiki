@@ -249,6 +249,7 @@ Bottom sheets present a set of choices while blocking interaction with the rest 
 | scrimVisible | Boolean | Create obscures background when scrim visible set to true when the BottomSheet expand. Scrim also blocks interaction with the rest of the screen when visible. The default value is true | No | true |
 | showHandle | Boolean | If true, the handle would be visible on top of the BottomSheet. The default value is true. | No | true |
 | slideOver | Boolean | If true, then sheetContent would be drawn in full length & it just get slided in the visible region. If false then, the sheetContainer placed at the bottom & its height could be at peekHeight, fullheight or hidden when dragged by Handle or swipe down. | No | true |
+| enableSwipeDismiss | Boolean | if false, bottomSheet will not be dismissed after swipe down gesture. | No | false |
 | bottomSheetTokens | BottomSheetTokens? | Tokens to provide appearance values. If not provided then bottomSheet tokens will be picked from [AppThemeController]. | No | null |
 | content | @Composable () -> Unit | The content of rest of the screen. | Yes | N/A |
 
