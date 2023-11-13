@@ -230,6 +230,25 @@ A Banner displays a prominent message and related actions for users to address i
 | accessoryTextButton2OnClick | () -> Unit | The callback to be invoked when the second accessory button is clicked. | No | null |
 | bannerTokens | BannerTokens? | The tokens to be used to customize the component. | No | null |
 
+### Control Tokens
+| Token | Description | Return Type |
+| --- | --- | --- |
+| backgroundColor | Returns the background color for a banner. | Brush |
+| textColor | Returns the text color for a banner. | Color |
+| actionIconColor | Returns the color for the action icon in a banner. | Color |
+| leadingIconColor | Returns the color for the leading icon in a banner. | Color |
+| actionButtonColor | Returns the color for the action button in a banner. | Color |
+| leadingIconSize | Returns the size of the leading icon in a banner. | Dp |
+| actionIconSize | Returns the size of the action icon in a banner. | Dp |
+| padding | Returns the padding values for a banner. | PaddingValues |
+| textTypography | Returns the text typography for a banner. | TextStyle |
+| actionButtonTextTypography | Returns the typography for the action button text. | TextStyle |
+| leadingIconAndTextSpacing | Returns the spacing between the leading icon and text. | Dp |
+| textAndActionButtonSpacing | Returns the spacing between text and the action button. | Dp  |
+| accessoryActionButtonsSpacing | Returns the spacing for accessory action buttons. | Dp |
+| textAndAccessoryButtonSpacing | Returns the spacing between text and accessory button. | Dp |
+
+
 # Bottom Drawer
 **Package: com.microsoft.fluentui.tokenized.drawer**
 
