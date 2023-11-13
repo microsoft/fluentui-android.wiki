@@ -890,6 +890,27 @@ Create a Shimmer effect
 | `knockoutEffectColor` | Returns the color used for the knockout effect in a Shimmer control. | `Color` |
 | `color` | Returns the color used for the shimmer effect in a Shimmer control. | `Color` |
 
+# SideRail
+**Package: com.microsoft.fluentui.tokenized.navigation**\
+\
+Side rails provide access to multiple destinations in your app. Used mainly in tablets and wide-screen devices.
+
+### Params
+
+| Parameter | Type | Description | Is Parameter Mandatory | Default Value for Non-Mandatory Parameters |
+| --- | --- | --- | --- | --- |
+| topTabDataList | List<TabData> | List of [TabData] to create top tabs. | Yes | N/A |
+| modifier | Modifier | [Modifier] to be applied to this item. | No | Modifier |
+| topTabSelectedIndex | Int | Index of the selected top tab. | No | 0 |
+| bottomTabSelectedIndex | Int | Index of the selected bottom tab. | No | -1 |
+| header | @Composable (() -> Unit)? | [Composable] to provide a header view. | No | null |
+| showIconText | Boolean | Whether to show text under icons in top and bottom tabs. | No | false |
+| bottomTabDataList | List<TabData>? | List of [TabData] to create bottom tabs. | No | null |
+| tabItemTokens | TabItemTokens? | [TabItemTokens] to apply on tabs. | No | null |
+| sideRailTokens | SideRailTokens? | Provide appearance values. If not provided, then tokens will be picked from AppThemeController. | No | null |
+
+
+
 # Snackbar
 **Package: com.microsoft.fluentui.tokenized.notification**\
 \
