@@ -510,6 +510,8 @@ Drawer block interaction with the rest of an app’s content with a scrim. They 
 | scrimVisible | Boolean | Create obscures background when scrim visible set to true when the drawer is open. The default value is true | No | true |
 | drawerTokens | DrawerTokens? | Tokens to provide appearance values. If not provided then drawer tokens will be picked from [FluentTheme] | No | null |
 | drawerContent | @Composable () -> Unit | Composable that represents content inside the drawer | Yes | N/A |
+| preventDismissalOnScrimClick | Boolean | when true, the drawer will not be dismissed when the scrim is clicked/ tapped | No | false |
+| onScrimClick | () -> Unit | callback to be invoked when the scrim is clicked | No | {} |
 
 ### Control Tokens
 | Token | Description | Return Type |
