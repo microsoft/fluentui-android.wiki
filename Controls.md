@@ -933,6 +933,8 @@ Whenever the user edits the text, onValueChange is called with the most up to da
 | keyboardOptions | KeyboardOptions | Software keyboard options that contains configuration such as [KeyboardType] and [ImeAction]. | No | KeyboardOptions() |
 | keyboardActions | KeyboardActions | When the input service emits an IME action, the corresponding callback is called. Note that this IME action may be different from what you specified in [KeyboardOptions.imeAction]. | No | KeyboardActions() |
 | visualTransformation | VisualTransformation | The visual transformation filter for changing the visual representation of the input. By default no visual transformation is applied. | No | VisualTransformation.None |
+| textFieldContentDescription | String? | custom content description for accessibility purposes | No | null |
+| decorationBox | @Composable ((@Composable () -> Unit) -> Unit)? | [composable lambda that allows you to add decorations around a text field | No | null |
 | textFieldTokens | TextFieldTokens? | Optional Tokens to customize appearance of TextField
 
 ### Control Tokens
