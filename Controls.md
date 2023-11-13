@@ -881,6 +881,7 @@ Create a Shimmer effect
 | modifier | Modifier | Modifier for shimmer. | No | Modifier |
 | shape | ShimmerShape | Shape of the shimmer. See [ShimmerShape] for shapes. | No | ShimmerShape.Box |
 | shimmerTokens | ShimmerTokens? | Token values for shimmer. | No | null |
+| content | @Composable () -> Unit | Content to be shimmered | No | N/A |
 
 ### Control Tokens
 | Token | Description | Return Type |
