@@ -909,7 +909,14 @@ Side rails provide access to multiple destinations in your app. Used mainly in t
 | tabItemTokens | TabItemTokens? | [TabItemTokens] to apply on tabs. | No | null |
 | sideRailTokens | SideRailTokens? | Provide appearance values. If not provided, then tokens will be picked from AppThemeController. | No | null |
 
-
+### Control Tokens
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| `borderColor` | Color of the border | 'Color` |
+| `topMargin` | Returns the color of the top border of the SideRail | `Dp` |
+| `bottomMargin` | Returns the value of bottom margin of the SideRail | `Dp` |
+| `borderWidth` | Returns the value of width of the border | `Dp` |
+| `headerPadding` | Returns padding values | `PaddingValues` |
 
 # Snackbar
 **Package: com.microsoft.fluentui.tokenized.notification**\
@@ -923,6 +930,7 @@ Snackbar are transient Notification control used to deliver information which ca
 | snackbarState | SnackbarState | Queue to store all the Notification requests. | Yes | N/A |
 | modifier | Modifier | Optional modifier to be applied to Snackbar. | No | Modifier |
 | snackbarTokens | SnackBarTokens? | Optional Tokens to redesign Snackbar. | No | null |
+
 
 ### Control Tokens
 | Token | Description | Return Type |
