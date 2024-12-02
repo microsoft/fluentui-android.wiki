@@ -12,7 +12,7 @@ An app bar appears at the top of an app screen, below the status bar, and enable
 | subTitle | String? | Subtitle to be displayed | No | null |
 | logo | @Composable (() -> Unit)? | Composable to be placed at left of Title | No | null |
 | searchMode | Boolean | Boolean to enable/disable searchMode | No | false |
-| navigationIcon | FluentIcon | Navigate Back Icon to be placed at extreme left | No | FluentIcon(SearchBarIcons.Arrowback, flipOnRtl = true) |
+| navigationIcon | FluentIcon | Navigate Back Icon to be placed at extreme left | No | null |
 | postTitleIcon | FluentIcon | Icon to be placed after title making the title clickable | No | FluentIcon() |
 | preSubtitleIcon | FluentIcon | Icon to be placed before subtitle | No | FluentIcon() |
 | postSubtitleIcon | FluentIcon | Icon to be placed after subtitle | No | FluentIcon(ListItemIcons.Chevron, contentDescription = LocalContext.current.resources.getString(R.string.fluentui_chevron)) |
@@ -23,6 +23,7 @@ An app bar appears at the top of an app screen, below the status bar, and enable
 | appTitleDelta | Float | Ratio of opening of appTitle | No | 1.0F |
 | accessoryDelta | Float | Ratio of opening of accessory View | No | 1.0F |
 | appBarTokens | AppBarTokens? | Optional Tokens for App Bar to customize it | No | null |
+| centerAlignAppBar | Boolean? | center align app bar | No | false|
 
 ### Control Tokens
 | Token | Description | Return Type |
