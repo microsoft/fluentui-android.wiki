@@ -854,6 +854,7 @@ API to create a searchbar. This control takes input from user's keyboard and run
 | microphoneCallback | (() -> Unit)? | Callback to be provided to microphone icon, available at right side. | No | null |
 | navigationIconCallback | (() -> Unit)? | Callback to be provided to navigation icon, present at left side. | No | null |
 | rightAccessoryIcon | FluentIcon? | [FluentIcon] Object which is displayed on the right side of microphone. | No | null |
+| leftAccessoryIcon | FluentIcon? | [FluentIcon] Object which is displayed on the left side of Searchbar. | No | SearchBarIcons.Search |
 | searchBarTokens | SearchBarTokens? | Tokens which help in customizing appearance of search bar. | No | null |
 
 ### Control Tokens
@@ -871,6 +872,11 @@ API to create a searchbar. This control takes input from user's keyboard and run
 | `circularProgressIndicatorSize` | Returns the size used for the progress indicator in a SearchBar control. | `CircularProgressIndicatorSize` |
 | `searchBarPadding` | Returns the padding used for a SearchBar control. | `PaddingValues` |
 | `height` | Returns the height used for a SearchBar control. | `Dp` |
+| `cornerRadius` | Returns the corner radius used for a SearchBar control. | `Dp` |
+| `elevation` | Returns the elevation used for a SearchBar control. | `Dp` |
+| `borderWidth` | Returns the border width used for a SearchBar control. | `Dp` |
+| `borderColor` | Returns the border color used for a SearchBar control. | `Color` |
+| `borderWidth` | Returns the shadow color used for a SearchBar control. | `Color` |
 
 # Segmented Control
 **Package: com.microsoft.fluentui.tokenized.demos**\
