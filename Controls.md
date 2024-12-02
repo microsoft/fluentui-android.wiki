@@ -54,11 +54,13 @@ API to generate an avatar for a Person. Avatar behavior uses person image(if ava
 | modifier | Modifier | Optional Modifier for avatar | No | Modifier |
 | size | AvatarSize | Set Size of Avatar | No | AvatarSize.Size32 |
 | enableActivityRings | Boolean | Enable/Disable Activity Rings on Avatar | No | false |
+| enableActivityDot | Boolean | Enable/Disable Activity dot on Avatar | No | false |
 | enablePresence | Boolean | Enable/Disable Presence Indicator on Avatar, if cutout is provided then presence indicator is not displayed | No | true |
 | cutoutIconDrawable | Int? | cutout drawable | No | null |
 | cutoutIconImageVector | ImageVector? | cutout image vector | No | null |
 | cutoutStyle | CutoutStyle | shape of the cutout | No | CutoutStyle.Circle |
 | cutoutContentDescription | String? | accessibility description for the cutout | No | null |
+| cutoutColorFilter | ColorFilter| cutout icon color | No | null |
 | avatarToken | AvatarTokens? | Token to provide appearance values to Avatar | No | null |
 ### Control Tokens
 | Token | Description | Return Type |
@@ -102,6 +104,10 @@ Generate an AvatarCarousel. This is a horizontally scrollable bar which is made 
 | `textTypography` | Returns the typography style of the text | `TextStyle` |
 | `subTextTypography` | Returns the typography style of the subtext | `TextStyle` |
 | `padding` | Returns the padding | `Dp` |
+| `unreadDotBorderStroke` | Returns the border stroke for unread dot| `BorderStroke` |
+| `unreadDotBackgroundBrush` | Returns the background brush for unread dot| `Brush` |
+| `unreadDotSize` | Returns the size for unread dot| `Dp` |
+| `unreadDotOffset` | Returns the offset for unread dot| `Dp` |
 
 # Avatar Group
 **Package: com.microsoft.fluentui.tokenized.persona**\
@@ -118,6 +124,7 @@ Avatar pie shows two to three avatars in a single circular container. It's used 
 | style | AvatarGroupStyle | Set style of AvatarGroup | No | AvatarGroupStyle.Stack |
 | maxVisibleAvatar | Int | Maximum number of avatars to be displayed. If number is less than total Group size, Overflow Avatar is added | No | DEFAULT_MAX_AVATAR |
 | enablePresence | Boolean | Enable/Disable Presence Indicator in Avatars. Works only for [AvatarGroupStyle.Pile] | No | false |
+| enableActivityDot | Boolean | Enable/Disable Activity dot on Avatar group.  Works only for [AvatarGroupStyle.Stack]| No | false |
 | avatarToken | AvatarTokens? | Token to provide appearance values to Avatar | No | null |
 | avatarGroupToken | AvatarGroupTokens? | Token to provide appearance values to AvatarGroup | No | null |
 
