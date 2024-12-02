@@ -105,7 +105,9 @@ Generate an AvatarCarousel. This is a horizontally scrollable bar which is made 
 # Avatar Group
 **Package: com.microsoft.fluentui.tokenized.persona**\
 \
-API to create a group of Avatar. This can be done in 2 formats, AvatarGroupStyle.Stack or AvatarGroupStyle.Pile. Stack has negative spacing between Avatars whereas Pile has positive. Activity Rings Can be enabled in both type of Groups, but presence indicator can be seen only in Pile
+API to create a group of Avatar. This can be done in 3 formats, AvatarGroupStyle.Stack, AvatarGroupStyle.Pile or AvatarGroupStyle.Pie. Stack has negative spacing between Avatars whereas Pile has positive. Activity Rings Can be enabled in both type of Groups, but presence indicator can be seen only in Pile.
+Avatar pie shows two to three avatars in a single circular container. It's used in cases where space is exteremely limited.
+
 ### Params
 | Parameter | Type | Description | Is Parameter Mandatory | Default Value for Non-Mandatory Parameters |
 |-----------|------|-------------|------------------------|-------------------------------------------|
