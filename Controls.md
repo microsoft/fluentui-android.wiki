@@ -1033,6 +1033,70 @@ Snackbar are transient Notification control used to deliver information which ca
 | `leftIconSize` | Returns the size used for the left icon in a SnackBar control. | `Dp` |
 | `dismissIconSize` | Returns the size used for the dismiss icon in a SnackBar control. | `Dp` |
 
+# Stackable Snackbar
+**Package: com.microsoft.fluentui.tokenized.notification**
+
+A Stackable Snackbar is a UI component used to display brief, dismissible messages at the bottom of the screen. It can manage and display multiple snackbars in a stack. This stack can be in a `collapsed` state, where only a few items are visible and peek from behind each other, or an `expanded` state, which shows a scrollable list of all snackbars. The component supports animations for adding, removing, and dismissing snackbars, including a swipe-to-dismiss gesture.
+
+## SnackBarStack
+The main composable for displaying the stack of snackbars. It is managed by a `SnackBarStackState`.
+
+### Params
+| Parameter | Type | Description | Is Parameter Mandatory | Default Value for Non-Mandatory Parameters |
+| --- | --- | --- | --- | --- |
+| state | SnackBarStackState | The state object that manages the snackbar items, their visibility, and the expanded/collapsed state of the stack. | Yes | N/A |
+| snackBarStackConfig | SnackBarStackConfig | Configuration for the stack's appearance and layout behavior, such as spacing and peek height. | No | SnackBarStackConfig() |
+| enableSwipeToDismiss | Boolean | If true, the top visible snackbar in a collapsed stack, or any snackbar in an expanded stack, can be swiped horizontally to dismiss. | No | true |
+
+## rememberSnackBarStackState
+A composable function to create and remember an instance of `SnackBarStackState`.
+
+### Params
+| Parameter | Type | Description | Is Parameter Mandatory | Default Value for Non-Mandatory Parameters |
+| --- | --- | --- | --- | --- |
+| initial | List<SnackBarItemModel> | The initial list of snackbar items to be displayed in the stack. | No | emptyList() |
+| maxExpandedSize | Int | The maximum number of snackbars to show when the stack is expanded. | No | 10 |
+| maxCollapsedSize | Int | The maximum number of snackbars to show when the stack is collapsed. | No | 5 |
+
+## SnackBarItemModel
+This is the data model for an individual snackbar item within the stack.
+
+### Params
+| Parameter | Type | Description | Is Parameter Mandatory | Default Value for Non-Mandatory Parameters |
+| --- | --- | --- | --- | --- |
+| message | String | The main text message to be displayed in the snackbar. | Yes | N/A |
+| id | String | A unique identifier for the snackbar item. | No | A randomly generated UUID string. |
+| style | SnackbarStyle | The visual style of the snackbar, e.g., `Neutral`, `Danger`, `Warning`. | No | SnackbarStyle.Neutral |
+| leadingIcon | FluentIcon? | An optional icon to display at the start (left side) of the snackbar. | No | null |
+| trailingIcon | FluentIcon? | An optional icon to display at the end (right side) of the snackbar. | No | null |
+| subTitle | String? | An optional second line of text to display below the main message. | No | null |
+| actionText | String? | Optional text for an action button. If null, no action button is shown. | No | null |
+| snackBarToken | StackableSnackBarTokens | Tokens for customizing this specific snackbar's appearance. | No | StackableSnackBarTokens() |
+| onActionTextClicked | () -> Unit | The callback to be invoked when the action button is clicked. | No | {} |
+
+## SnackBarStackConfig
+This data class provides configuration for the layout and appearance of the `SnackBarStack`.
+
+### Params
+| Parameter | Type | Description | Is Parameter Mandatory | Default Value for Non-Mandatory Parameters |
+| --- | --- | --- | --- | --- |
+| snackbarGapWhenExpanded | Dp | The vertical gap between snackbars when the stack is expanded. | No | 10.dp |
+| maxSnackbarHeightWhenCollapsed | Dp | The maximum height of a snackbar item when the stack is collapsed. | No | 80.dp |
+| maximumTextLinesWhenCollapsed | Int | The maximum number of text lines for the message and subtitle combined when the stack is collapsed. | No | 2 |
+| snackbarPeekHeightWhenCollapsed | Dp | The vertical distance one snackbar peeks from the one below it when the stack is collapsed. | No | 8.dp |
+| snackbarStackBottomPadding | Dp | The padding at the bottom of the entire snackbar stack. | No | 20.dp |
+| snackbarStackExpandedTopPadding | Dp | The padding at the top of the stack when it's expanded, providing extra scrollable space. | No | 200.dp |
+
+### Control Tokens
+These tokens are exposed by `StackableSnackBarTokens` and can be used to customize the appearance and animations of the snackbar. Note that `StackableSnackBarTokens` extends from the base `SnackBarTokens`, so all tokens from `SnackBarTokens` are also applicable.
+
+| Token | Description | Return Type |
+|-------|-------------|-------------|
+| shadowElevationValue | Defines the shadow elevation of the snackbar card. | Dp |
+| snackbarWidthScalingFactor | The scaling factor for the width of snackbars that are lower in the stack when collapsed. The factor is applied exponentially to create a visual perspective effect. | Float |
+| entryAnimationType | Defines the entry animation for a new snackbar (e.g., slide in from below, fade in). | StackableSnackbarEntryAnimationType |
+| exitAnimationType | Defines the exit animation for a removed snackbar (e.g., slide out to left, fade out). | StackableSnackbarExitAnimationType |
+
 # Tab Bar
 **Package: com.microsoft.fluentui.tokenized.navigation**\
 \
